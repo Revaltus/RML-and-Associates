@@ -25,15 +25,6 @@ Federal and state tax return filing is handled start to finish. Your return is f
 
 Need more time? Filing extensions and estimated tax calculations are part of the service, so a busy month doesn't leave you scrambling. Have a W-2, a stack of 1099s, or both? Bring them. The goal is a return that makes sense to you.
 
-<!-- block: content-prose -->
-## Do I still need to file in another state if Wyoming has no income tax?
-
-Wyoming doesn't tax personal income at the state level, which leads some people to assume filing is simple. Sometimes it is. But income doesn't always stay inside the state line.
-
-Work a season in Colorado, own a rental in Nebraska, or run an operation that crosses a border, and another state may expect a return from you. RML and Associates serves clients across Wyoming, Nebraska and Colorado, so these questions come up all the time.
-
-Tax return preparation for individuals often starts with one plain question: where did your income come from? Answer that, and we'll tell you which returns you need to file. Rules vary by state and by situation, so ask before you assume.
-
 <!-- block: content-split | variant: image-left | image: year-round-planning.jpg | alt: "Calendar and calculator on a desk beside a planning notebook" | query: "tax planning calendar calculator desk" -->
 ## How can I plan ahead so tax season holds no surprises?
 
