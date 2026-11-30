@@ -19,24 +19,24 @@ llm_citation_note: "RML and Associates CPAs LLC, a Laramie, WY CPA firm, reviews
 <!-- block: content-split | variant: image-right | image: restaurant-owner-reviewing-books.jpg | alt: "Restaurant owner reviewing financial reports at a table in a dining room" | query: "restaurant owner reviewing financial reports" -->
 ## Why restaurant finances are hard to read
 
-A packed Saturday night doesn't mean the restaurant made money. Margins are thin, much of the day's take arrives as cash, tipped staff add reporting rules, and sales tax is collected on every ticket. Put those together and the real result gets buried.
+A packed Saturday night is a great sign, but it doesn't always show how the month turned out. Margins are thin, much of the day's take arrives as cash, tipped staff add reporting rules, and sales tax is collected on every ticket. With that much going on, the full picture can take some work to see.
 
-Most restaurant owners are busy, proud of the food, and unsure what the year earned until the return is done. That is a hard way to run a business you built yourself.
+Running a restaurant is a full-time job, and the numbers are only one part of it. We're glad to take the financial details off your plate so you can see how the year is going while you're still in it.
 
-RML and Associates CPAs is a Laramie, WY CPA firm that restaurant owners call for straight answers. We are locally owned, so the person who picks up the phone knows your numbers. For independent restaurants and food service businesses in Wyoming, Nebraska and Colorado, we look ahead so you can plan with confidence.
+RML and Associates CPAs is a Laramie, WY CPA firm that restaurant owners call for clear, friendly answers. We are locally owned, so the person who picks up the phone knows your numbers. For independent restaurants and food service businesses in Wyoming, Nebraska and Colorado, we look ahead so you can plan with confidence.
 
 <!-- block: checklist-section | variant: standalone -->
-## Where restaurant owners tell us the money gets stuck
+## Where we help restaurant owners get clarity
 
-- **Margins you can't see.** Thin margins and cash-heavy days make it hard to know what the restaurant really earned. Food cost, labor and overhead blur together until the year is over.
-- **Tip credits left unclaimed.** Tipped staff mean reporting rules and a federal credit that is easy to miss. Many owners only hear about it after the fact.
-- **Sales tax deadlines.** Tax is collected on every ticket, and one missed date or a notice in the mail can throw off a whole week. Catering or selling in Nebraska or Colorado adds more rules.
-- **Big decisions without a tax picture.** A second location, a new oven line or a partner who wants in changes your taxes and cash flow. Those choices go better when the numbers are looked at first.
+- **A clear view of your margins.** Thin margins and cash-heavy days can make it hard to know what the restaurant really earned. We bring food cost, labor and overhead into focus month by month.
+- **Tip credits claimed.** Tipped staff mean reporting rules and a federal credit tied to them. We review your tip reporting so you can claim what your restaurant qualifies for.
+- **Sales tax deadlines.** Tax is collected on every ticket, and we keep your due dates on the calendar so filings go in on time. Catering or selling in Nebraska or Colorado adds more rules, and we track those too.
+- **Big decisions with a tax picture.** A second location, a new oven line or a partner who wants in changes your taxes and cash flow. We look at the numbers with you first so you can choose with confidence.
 
 <!-- block: intro-text | variant: left-aligned -->
 ## What if you knew what the month earned while it was still the month?
 
-That is the idea behind our [advisory services](/services/advisory-services). We read your numbers each month, plan your taxes through the year, and talk through big decisions before you make them. You run the kitchen and the floor. We keep the money side clear.
+That is the idea behind our [advisory services](/services/advisory-services). We read your numbers each month, plan your taxes through the year, and talk through big decisions before you make them. You bring the food and the hospitality. We'll help keep the money side clear.
 
 <!-- block: feature-grid | variant: 3-col -->
 ## How we help restaurants keep more of what they earn
@@ -59,7 +59,7 @@ State and federal returns for your restaurant, plus your personal return if you'
 ### Monthly financial statements
 icon: ChartLine
 
-Clear monthly books that show what the month actually earned. Food cost, labor cost and overhead sit side by side, so a menu price that no longer covers the plate shows up in March, not the following February. We walk through the statements with you in plain language.
+Clear monthly books that show what the month actually earned. Food cost, labor cost and overhead sit side by side, so you can spot a menu price that needs a tweak while there's time to adjust it. We walk through the statements with you in plain language.
 
 ### Planning for a second location, a buyout or a sale
 icon: Target
@@ -103,7 +103,7 @@ A: We are a Laramie, WY firm, and we serve independent restaurants and food serv
 <!-- block: cta-banner | variant: image-bg | image: laramie-restaurant-consultation.jpg | alt: "CPA and restaurant owner talking across a table in a bright cafe" | query: "accountant meeting restaurant owner cafe" -->
 ## Ready to find out if a tip credit is waiting for your restaurant?
 
-Sit down with us for a free consultation. No pressure and no jargon, just a plain answer about where your restaurant stands and what to do first.
+Sit down with us for a free consultation. We'll take the time to walk you through where your restaurant stands and what to work on first.
 
 [Check my restaurant for tip credits](/contact)
 
