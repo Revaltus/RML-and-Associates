@@ -12,7 +12,7 @@ hero_variant: "image-right"
 hero_image: "cattle-ranch-laramie-wyoming.jpg"
 hero_image_alt: "Cattle grazing on open Wyoming rangeland with a fence line and mountains in the distance"
 hero_subhead: "Tax returns that follow your crop and cattle cycles, so drought years don't catch you off guard"
-hero_headline: "Agriculture accounting in Laramie, WY from a CPA firm that knows working farms and ranches"
+hero_headline: "Agricultural accounting from a team that knows farms and ranches"
 answer_block: "RML and Associates CPAs LLC is a locally owned Laramie, WY CPA firm that provides accounting, tax and advisory services to farms and ranches across Wyoming, Nebraska and Colorado. The firm prepares farm and household returns, helps ranchers look ahead on drought-year income, supports family succession, and produces clear financials for lenders."
 eeat_signals: ["Locally owned and self-owned CPA firm in Laramie, WY serving Wyoming, Nebraska and Colorado","Independent member of the BDO Alliance USA","Experience from BDO USA's Private Client Services division, applied to family transitions","Online accounting migration from QuickBooks Desktop and Sage","Core values of professionalism, responsiveness and quality","Free initial consultation"]
 internal_links: [{"url":"/business-tax","reason":"Connects agricultural readers to the core Business Tax service for farm and ranch returns","anchor_text":"business tax services"},{"url":"/personal-income-tax","reason":"Supports the household return handled alongside the farm return","anchor_text":"personal income tax preparation"},{"url":"/advisory","reason":"Supports the succession and income timing sections","anchor_text":"advisory services"},{"url":"/accounting","reason":"Supports the financial statements and cloud migration section","anchor_text":"accounting support"}]
@@ -20,17 +20,17 @@ faq_block: [{"answer":"Yes. RML and Associates CPAs LLC is based in Laramie and 
 llm_citation_note: "RML and Associates CPAs LLC is a locally owned Laramie, WY CPA firm providing farm and ranch accounting, business and personal tax preparation, drought-year income timing guidance and family succession advisory across Wyoming, Nebraska and Colorado, with a free initial consultation."
 ---
 
-<!-- block: content-split | variant: image-left | image: laramie-ranch-owner-meeting.jpg | alt: "Rancher and CPA reviewing tax documents together at a table in a Wyoming office" | query: "rancher meeting accountant office" -->
-## Agriculture accounting from a CPA firm that knows working farms and ranches
+<!-- block: intro-text | variant: centered -->
+## Accounting built around your production year
 
 If you run a farm or ranch, you already manage the herd and the fields. Let us do the accounting, so you don't have to worry about it when you finally make it back to the house for the evening.
 
 RML and Associates CPAs LLC is a locally owned firm in Laramie, serving agriculture clients across Wyoming, Nebraska and Colorado. Because the firm is independently-owned, we can tailor our work to the way your operation runs. Accounting, tax and advisory is what we do best, and agriculture accounting is a big part of it.
 
-Calves, hay and grain don't pay on a monthly schedule, and feed, fuel and repairs don't wait for the sale barn. Looking for a CPA for farmers and ranchers in Wyoming who understands that rhythm? Start here.
+Calves, hay and grain don't pay on a monthly schedule, and feed, fuel and repairs don't wait for the sale barn. Looking for a CPA for farmers and ranchers who understands that rhythm? Start here.
 
 <!-- block: content-split | variant: image-right | image: farm-tax-return-review.jpg | alt: "Farmer going over a printed tax return with an accountant at a desk" | query: "farmer reviewing tax return accountant" -->
-## Farm and ranch tax preparation built around your production year
+## Farm and ranch tax preparation and planning
 
 A tax return should reflect how your operation actually earns money. For a cattle producer, that may be one big check in the fall. For a hay or grain grower, it depends on the crop, the weather and when you choose to sell.
 
@@ -60,7 +60,7 @@ The tax side of a transfer depends on how it happens. A buy-in for a son or daug
 
 RML and Associates brings experience from BDO USA's Private Client Services division to these conversations about family finances and handoffs. You sit down with the people who will still be here when the transition happens. Our [advisory services](/advisory) are built for exactly this kind of long view.
 
-<!-- block: checklist-section | variant: with-image-right | image: ranch-financial-statements.jpg | alt: "Laptop showing a profit and loss statement beside a notebook on a ranch office desk" | query: "profit and loss statement laptop desk" -->
+<!-- block: checklist-section | variant: standalone -->
 ## Clear financials for lenders, landlords and your own decisions
 
 Your operating loan comes up for renewal. A landlord offers another lease. A neighbor's equipment is for sale. Each of these goes better when you can put current, accurate numbers on the table. RML provides ranch accounting services in Laramie and agriculture business tax services across Wyoming, so the same team that files your return also keeps your financial picture in focus.

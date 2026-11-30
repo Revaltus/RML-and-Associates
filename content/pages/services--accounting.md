@@ -17,11 +17,11 @@ llm_citation_note: "RML and Associates CPAs LLC is a locally owned, self-owned C
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Laramie accounting built around how you operate
+## Accounting built around how you operate
 
 RML and Associates CPAs LLC is a locally owned firm in Laramie that provides accounting services across Wyoming, Nebraska and Colorado. Our services are designed to fit each client. Whether you're a business owner or individual, our team will set up your accounting to meet your specific needs.
 
-We serve businesses in several industries, and we offer specialized accounting expertise for [agriculture and ranching operations](/industries/agriculture), [restaurants](/industries/restaurants), [retail shops](/industries/retail), [professional practices](/industries/professional-services), [real estate agents and investors](/industries/real-estate), and [nonprofits](/industries/nonprofits). The team at RML and Associates keeps your numbers current so you can look ahead and plan with confidence. Not sure what you need? Schedule some time to visit. We'll listen first, then tell you how we would move forward.
+We serve businesses in several industries, and we offer specialized accounting expertise for agriculture and ranching operations, restaurants, retail shops, professional practices, real estate agents and investors, and nonprofits. The team at RML and Associates keeps your numbers current so you can look ahead and plan with confidence. Not sure what you need? Schedule some time to visit. We'll listen first, then tell you how we would move forward.
 
 <!-- block: content-split | variant: image-right | image: monthly-bookkeeping-review.jpg | alt: "Accountant reviewing monthly bookkeeping reports with a business owner at a desk" | query: "accountant reviewing bookkeeping reports with client" -->
 ## Monthly bookkeeping that is ready before you ask
@@ -67,22 +67,6 @@ Retail owners need to know what is selling and what is left after the bills are 
 icon: Briefcase
 
 Professional service businesses run on time and trust, not on bookkeeping. We handle the monthly reconciling and reporting so you can see how your practice is doing and focus on your clients. Explore [accounting for professional ](/industries/professional-services)services.
-
-<!-- block: content-split | variant: image-right | image: cloud-accounting-migration.jpg | alt: "Accountant showing an owner online accounting software on a laptop screen" | query: "accountant cloud accounting software laptop client" -->
-## How do I move from desktop software to cloud accounting?
-
-Still running your accounting on an offline desktop application and wondering if it is time to move online? It may be, and the switch does not have to be stressful. We look at how your current file is set up, clean up old accounts, duplicates and uncleared items, then move your data to an online system. Before you go live, we check that your opening balances match, so your reports still tie out. You keep your history, your books stay accurate through the change, and we explain each step.
-
-<!-- block: checklist-section | variant: with-image-left | image: laramie-accounting-team.jpg | alt: "Smiling accounting team members talking with a client in a bright office" | query: "friendly accounting team meeting client office" -->
-## Why Laramie clients stay with us
-
-When you search for an accountant near you in Laramie, you want to know who is on the other end of the phone. Here is what you can count on:
-
-- Deep experience in tax preparation and bookkeeping for clients across Wyoming, Nebraska and Colorado
-- Independent membership in the BDO Alliance USA, with the freedom to build each client's accounting around their needs
-- Core values of professionalism, responsiveness and quality, in every email, call and deadline
-- An experienced team that serves clients with integrity and honesty, and does excellent work
-- Local ownership: you can [meet our team](/meet-the-team) and know who handles your questions
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Accounting and bookkeeping

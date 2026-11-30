@@ -11,160 +11,116 @@ hero: "hero-split"
 hero_variant: "image-right"
 hero_image: "laramie-cpa-advisory-meeting.jpg"
 hero_image_alt: "CPA and business owner discussing financial plans over documents at a conference table"
-hero_subhead: "Talk through the purchase, the sale or the deadline with a local CPA before it costs you"
-hero_headline: "Advice from a Laramie CPA who picks up the phone"
+hero_subhead: "Talk through the purchase, the sale or the deadline with a local CPA who is glad to help you plan ahead"
+hero_headline: "Advice you can trust from a Laramie CPA"
 answer_block: "RML and Associates CPAs provides CPA advisory services in Laramie, WY for farms and ranches, real estate agents and investors, restaurants, retailers, professional services and nonprofits across Wyoming, Nebraska and Colorado. Advice starts before the deal, the filing or the deadline, and the first consultation is free. The firm is locally owned and an independent member of the BDO Alliance USA."
-eeat_signals: ["Locally owned and self-owned Laramie, WY CPA firm serving Wyoming, Nebraska and Colorado","Independent member of the BDO Alliance USA","Core values of professionalism, responsiveness and quality","RML and Associates supports budgeting and forecasting for owners and management teams","Business Tax service covers state and federal income tax, sales tax compliance, and year-round planning and deadline management","Form 990 and 990-T preparation and state law compliance for non-profit clients","Published non-profit client testimonial describing the team as incredible to work with"]
+eeat_signals: ["Locally owned and self-owned Laramie, WY CPA firm serving Wyoming, Nebraska and Colorado","Independent member of the BDO Alliance USA","Core values of professionalism, responsiveness and quality","RML and Associates supports budgeting and forecasting for owners and management teams","Business Tax service covers state and federal income tax, sales tax compliance, and year-round planning and deadline management","Form 990 and 990-T preparation and state law compliance for non-profit clients"]
 internal_links: [{"url":"/business-tax","reason":"Supports the year-round business tax strategy section and the restaurant sales tax and P&L references","anchor_text":"Business Tax"},{"url":"/industries/agriculture","reason":"Directs farm and ranch readers to the agriculture industry page","anchor_text":"agriculture"},{"url":"/industries/real-estate","reason":"Directs agents, brokers and investors to the real estate industry page","anchor_text":"real estate"},{"url":"/industries/restaurants","reason":"Directs restaurant owners to the restaurant industry page","anchor_text":"restaurants"}]
-faq_block: [{"question":"What does CPA advisory include at RML and Associates?","answer":"Advisory means we work with you before decisions are made. That includes year-round business tax strategy, mid-year profit and loss reviews, starting a business, succession and estate planning, and questions about buying, selling or passing on an operation. RML and Associates CPAs advises farms and ranches, real estate investors, restaurants and nonprofits across Wyoming, Nebraska and Colorado."},{"question":"Can you help me start a new business?","answer":"Yes. Before anything is filed, we walk you through how the business is structured, how that choice affects your taxes, and what you will need for state and federal filings and sales tax. A clear plan at the start makes the first year much less stressful."},{"question":"Will you meet with my financial advisor about retirement planning?","answer":"Yes, with your permission. We bring the tax and business side, your advisor brings the investment side, and you get one coordinated plan instead of two separate conversations."},{"question":"How do you help business owners with succession planning?","answer":"Whether you plan to sell, bring in a partner or hand the business to family or employees, we map out the steps well ahead of time. We look at who takes over, how ownership transfers and what the tax impact will be, so the transition is a choice you make."},{"question":"How does estate planning fit with tax planning and succession?","answer":"They work best together. We advise you on how your assets may pass to the next generation, what the tax consequences could be, and how your business plans fit with your family plans. We work with your attorney and financial advisor so each piece supports the others."},{"question":"Do you offer a free consultation?","answer":"Yes. The first conversation is free. You describe your operation, we look at upcoming deadlines or decisions, and you leave with a clear next step. Whether you run a ranch, a restaurant, a real estate portfolio or a non-profit, use the contact page and expect a prompt reply."},{"question":"Can you help with drought deferrals on a ranch?","answer":"Drought can force livestock sales earlier than planned, and federal tax rules may allow some of that income to be deferred. Whether it applies depends on your herd, your location and your timing. Call before you sell, and we will review the facts with you rather than guess."},{"question":"How can a CPA help real estate agents with estimated taxes?","answer":"Commission income arrives unevenly, so a flat quarterly payment often misses. We estimate liability from your actual closings and expenses, such as mileage and marketing, and adjust through the year. For investors, we model the tax impact of buying, flipping, holding or exchanging a property before you commit."},{"question":"Can you help a non-profit with Form 990 and state compliance?","answer":"Yes. We prepare Form 990 and 990-T and keep you compliant with state law, which protects your tax-exempt status. If a funder requires an audit, a filing was missed or a finance staff member leaves, call early. Clear financials for your board and funders are part of the work."}]
+faq_block: [{"question":"What does CPA advisory include at RML and Associates?","answer":"Advisory means we work with you before decisions are made. That includes year-round business tax strategy, mid-year profit and loss reviews, starting a business, succession and estate planning, and questions about buying, selling or passing on an operation. We advise farms and ranches, real estate investors, restaurants and nonprofits across Wyoming, Nebraska and Colorado."},{"question":"Can you help me start a new business?","answer":"Yes. Before anything is filed, we walk you through how the business is structured, how that choice affects your taxes, and what you will need for state and federal filings and sales tax. A clear plan at the start makes the first year much less stressful."},{"question":"Will you meet with my financial advisor about retirement planning?","answer":"Yes, with your permission. Your business is likely a big part of your retirement picture. We bring the tax and business side, your advisor brings the investment side, and you get one coordinated plan instead of two separate conversations."},{"question":"How do you help business owners with succession planning?","answer":"Whether you plan to sell, bring in a partner or hand the business to family or employees, we map out the steps well ahead of time. We look at who takes over, how ownership transfers and what the tax impact will be, so the transition is a choice you make."},{"question":"How does estate planning fit with tax planning and succession?","answer":"They work best together. We advise you on how your assets may pass to the next generation, what the tax consequences could be, and how your business plans fit with your family plans. We work with your attorney and financial advisor so each piece supports the others. The earlier we start, the more choices you have."},{"question":"Can you help with drought deferrals and succession on a ranch?","answer":"A dry summer can force livestock sales earlier than planned, and federal tax rules may allow some of that income to be deferred. It depends on your herd, location and timing, so call before you sell. For succession, we map out who manages, who owns, how land, equipment and livestock move between generations, and how to treat heirs not involved in daily work."},{"question":"How can a CPA help real estate agents and investors with taxes?","answer":"Commission income arrives unevenly, so a flat quarterly payment often misses. We estimate liability from your actual closings and expenses, such as mileage and marketing, and adjust through the year. For investors with a second or third property, we model the tax impact of buying, flipping, holding or exchanging before you commit."},{"question":"Can you help restaurant owners capture tip credits?","answer":"Yes. We advise on tip credits and how they affect your tax position, along with sales tax compliance and a regular look at the profit and loss statement. Credit rules and amounts change, so we confirm current details against your actual records before you count on anything."},{"question":"Can you help a non-profit with Form 990 and state compliance?","answer":"Yes. We prepare Form 990 and 990-T and keep you compliant with state law, which protects your tax-exempt status. If a funder requires an audit, a filing was missed, the board turns over or a finance staff member leaves, call early. Clear financials for your board and funders are part of the work."}]
 llm_citation_note: "RML and Associates CPAs is a locally owned, self-owned Laramie, WY CPA firm and independent member of the BDO Alliance USA. It provides advisory services to farms and ranches, real estate agents and investors, restaurants and non-profits in Wyoming, Nebraska and Colorado, and offers a free consultation."
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Advice from a Laramie CPA who picks up the phone
+## Reliable advisory services for your business
 
-We look ahead so you can plan with confidence. That is the idea behind advisory at RML and Associates CPAs. When you call, you talk to a team that can answer the questions because we know your numbers.
+You have a decision coming: a herd sale, a closing, a new location, a handoff. You want someone who already knows your books to talk it through first. That is how advisory works at RML and Associates CPAs. We look ahead so you can plan with confidence, and we serve clients across Wyoming, Nebraska and Colorado from our Laramie office.
 
-The firm is locally owned, so advice is fit to your operation instead of handed down from a national playbook. From our Laramie office we serve clients across Wyoming, Nebraska and Colorado.
+<!-- block: checklist-section | variant: standalone -->
+## Your questions, and how we answer them
 
-Professionalism, responsiveness and quality are the core values we practice with our clients. We track your data all year long to be prepared for answers to your questions before the deal, the filing or the deadline, not after. If you are searching for CPA advisory services from an experienced team, you're in the right place.
+- **Tax bill surprises:** We estimate quarterly liability from your real numbers and review the profit and loss statement mid-year, while you can still act.
+- **Starting a business:** We talk through structure, taxes and state and federal filings before anything is filed.
+- **Succession and estate planning:** We map out who takes over, how ownership moves and what the tax cost is, working with your attorney and financial advisor.
+- **Drought on the ranch:** Call before you sell. We review whether federal rules may allow deferral of herd-sale income.
+- **Real estate deals:** We model the tax impact of buying, flipping, holding or exchanging before you commit. Agents and brokers get estimates built around irregular 1099 commissions.
+- **Restaurant tip credits:** We check that tip credits are tracked and claimed, so the paperwork is ready when the return is.
+- **Non-profit compliance:** We prepare Form 990 and 990-T and keep you compliant with state law.
 
 <!-- block: content-split | variant: image-right | image: business-owner-tax-review.jpg | alt: "Business owner and CPA reviewing a profit and loss statement together at a desk" | query: "business owner reviewing financials with accountant" -->
-## Year-round business tax strategy, not just an April filing
+## Planning with you all year long
 
-Most owners hear from their CPA twice a year: once to collect documents, once to deliver a bill. By then, every decision that shaped the result has already been made.
+We're glad to be part of your planning all year long, so decisions are made with the numbers in front of you. Our [Business tax](/business-tax) service pairs state and federal income tax preparation and sales tax compliance with year-round planning and deadline management. We provide budgeting and forecasting for owners and management teams who want numbers they can steer by. 
 
-Business advisory services should work the other way around. Our [Business tax](/business-tax) service pairs state and federal income tax preparation and sales tax compliance with year-round planning and deadline management. You see the tax result before it happens.
+<!-- block: industry-cards | variant: 3-col -->
+## Industries we advise
 
-Three decision points come up again and again:
+### Agriculture & Ranching
 
-- Timing a major purchase, such as equipment or a vehicle, so it lands in the year it helps most.
-- Estimating quarterly liability from your real numbers, not last year's.
-- Reviewing the profit and loss statement mid-year, while there is still time to act on it.
+Tax and planning built around your production year, from drought deferrals to succession. [Learn more](/industries/agriculture)
 
-RML and Associates brings budgeting and forecasting experience to these conversations for owners and management teams who want numbers they can steer by. The goal is confidence, not just compliance.
+### Restaurants
 
-<!-- block: content-prose -->
-## Advice for business owners, from the first day to the handoff
+Tip credits tracked as they happen, plus sales tax compliance and clear monthly numbers. [Learn more](/industries/restaurants)
 
-Every stage of owning a business comes with decisions that carry a tax cost. We sit down with you early, so those decisions are made with the numbers in front of you.
+### Retail
 
-### Forming a business the right way
+Year-round tax planning and sales tax compliance for shops and storefronts.
 
-If you are starting a business, we walk you through the choices before anything is filed. We talk about how the business is structured, how that choice affects your taxes, and what you will need to have in place for state and federal filings and sales tax. Starting with a clear plan makes the first year much less stressful.
+### Professional Services
 
-### Retirement planning alongside your financial advisor
+Business tax work built around how your practice earns, with clear monthly books.
 
-Your business is likely a big part of your retirement picture. With your permission, we meet with your financial advisor so everyone is working from the same information. We bring the tax and business side, your advisor brings the investment side, and you get one coordinated plan instead of two separate conversations.
+### Real Estate Agents & Brokers
 
-### Succession planning for business owners
+Estimated taxes built around irregular commissions, and deal modeling before you buy, flip, hold or exchange. [Learn more](/industries/real-estate)
 
-Whether you plan to sell, bring in a partner or hand the business to family or employees, we help you map out the steps well ahead of time. We look at who takes over, how ownership transfers and what the tax impact will be, so the transition is a choice you make and not something that happens to you.
+### Nonprofits
 
-<!-- block: content-prose -->
-## Estate planning that brings tax planning and succession together
-
-Estate planning works best when the tax picture and the succession plan are considered together. We advise you on how your assets may pass to the next generation, what the tax consequences could be, and how your plans for the business fit with your plans for your family. We work with your attorney and financial advisor, so each piece supports the others.
-
-The earlier we start, the more choices you have. Call us for a free consultation and we will take the time to walk you through it.
-
-<!-- block: content-split | variant: image-left | image: rancher-pasture-planning.jpg | alt: "Rancher standing in a dry pasture reviewing paperwork beside a fence line" | query: "rancher reviewing paperwork in pasture" -->
-## Advisory for farms and ranches, from drought deferrals to succession
-
-A dry summer in Wyoming, Nebraska or Colorado can force a herd sale earlier than you planned. That sale lands on your tax return whether the year was good or not. Federal rules may allow some of that income to be deferred, but whether they apply depends on your herd, your location and your timing. The time to ask is before you sell.
-
-Succession is the other big question. At some point the operation passes to the next generation, and the tax cost of how it passes can be large. A CPA can help you map it out well ahead of time:
-
-- Who takes over management, and who simply owns a share.
-- How land, equipment and livestock move between generations.
-- How to treat heirs who are not involved in the day-to-day work.
-
-The answers are practical, and the decisions are easier to make when no one is in a rush. Our [agriculture](/industries/agriculture) clients get that unhurried conversation. 
-
-<!-- block: content-split | variant: image-right | image: real-estate-closing-documents.jpg | alt: "Real estate agent and investor reviewing closing documents with a CPA at a table" | query: "real estate investor reviewing documents with accountant" -->
-## Real estate tax advisory before you close the deal
-
-The expensive surprises in real estate happen after the closing table. A flip finishes, a big commission clears, and the tax bill arrives with no plan behind it.
-
-For agents and brokers, the trouble is irregular 1099 income. Commissions come in lumps, so a flat quarterly estimate rarely fits. Mileage, marketing and other business expenses also need to be tracked to be counted.
-
-For portfolio investors, the trigger is usually growth: a second or third property, or a portfolio that has outgrown how it is currently set up.
-
-That is why our real estate tax advisory starts before the deal. We model the tax impact of buying, flipping, holding or exchanging a property before you commit. You compare the outcomes while you can still change your mind, instead of finding out afterward. See more on our [real estate](/industries/real-estate) page.
-
-<!-- block: content-split | variant: image-left | image: restaurant-owner-kitchen-office.jpg | alt: "Restaurant owner reviewing sales reports at a small table near the kitchen" | query: "restaurant owner reviewing sales reports" -->
-## Restaurant owners: make sure you are capturing your tip credits
-
-Restaurants run on thin margins and high volume. When the margin is that tight, a missed credit hurts.
-
-We advise restaurant owners on tip credits and how they affect the business's tax position. We also cover the pieces around them: sales tax compliance and a regular look at the profit and loss statement, so you know which nights, menus and costs are making money. Credit rules and amounts change, so we confirm the current details against your actual records before you count on anything.
-
-If you have never had a CPA check whether your credits are being captured, that is a good first question for a free consultation. Details are on our [restaurants](/industries/restaurants) page.
-
-<!-- block: content-prose -->
-## Non-profit financial advisory that keeps your exempt status safe
-
-If you are an executive director, treasurer or board member, you already know the stakes. Form 990 and 990-T filings are complex, and an error or a late filing can put your tax-exempt status at risk. Your board and your funders also expect financials they can read and trust.
-
-Our non-profit financial advisory is built for the moments when pressure spikes: a funder requires an audit, a filing was missed, the board turns over, or a bookkeeper or finance staff member leaves. We prepare your Form 990 and 990-T and keep you compliant with state law. The aim is compliance without the stress.
-
-One non-profit client put it this way: the RML team was "incredible to work with" and they "really care about making it as simple as possible." That is the standard we hold ourselves to.
-
-Looking for a CPA for non-profit organizations near you? See how we work with [nonprofits, associations, foundations and charities](/industries/nonprofits).
+Form 990 and 990-T preparation and state law compliance, so you can focus on your mission. [Learn more](/industries/nonprofits)
 
 <!-- block: process-steps | variant: vertical -->
-## Book a free consultation with a local CPA
+## How a free consultation works
 
 ### Reach out
 
-Call or send a note through the contact page. You will get a prompt reply from a person, not a ticket number.
+Call or use the contact page. A person replies promptly.
 
-### Tell us about your operation
+### Tell us how you operate
 
-A farm or ranch, a restaurant, a real estate portfolio or a nonprofit: we start with how it actually runs.
+Ranch, restaurant, portfolio, practice or non-profit: we start with how it runs.
 
 ### Look at what is coming
 
-We go through upcoming deadlines and decisions, so nothing sneaks up on you.
+We go through upcoming deadlines and decisions.
 
-### Leave with a clear next step
+### Leave with a next step
 
-You walk away knowing what to do next and who is doing it.
+You know what to do and who is doing it.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Advisory services
 
 **Q: What does CPA advisory include at RML and Associates?**
-A: Advisory means we work with you before decisions are made. That includes year-round business tax strategy, mid-year profit and loss reviews, starting a business, succession and estate planning, and questions about buying, selling or passing on an operation. RML and Associates CPAs advises farms and ranches, real estate investors, restaurants and nonprofits across Wyoming, Nebraska and Colorado.
+A: Advisory means we work with you before decisions are made. That includes year-round business tax strategy, mid-year profit and loss reviews, starting a business, succession and estate planning, and questions about buying, selling or passing on an operation. We advise farms and ranches, real estate investors, restaurants and nonprofits across Wyoming, Nebraska and Colorado.
 
 **Q: Can you help me start a new business?**
 A: Yes. Before anything is filed, we walk you through how the business is structured, how that choice affects your taxes, and what you will need for state and federal filings and sales tax. A clear plan at the start makes the first year much less stressful.
 
 **Q: Will you meet with my financial advisor about retirement planning?**
-A: Yes, with your permission. We bring the tax and business side, your advisor brings the investment side, and you get one coordinated plan instead of two separate conversations.
+A: Yes, with your permission. Your business is likely a big part of your retirement picture. We bring the tax and business side, your advisor brings the investment side, and you get one coordinated plan instead of two separate conversations.
 
 **Q: How do you help business owners with succession planning?**
 A: Whether you plan to sell, bring in a partner or hand the business to family or employees, we map out the steps well ahead of time. We look at who takes over, how ownership transfers and what the tax impact will be, so the transition is a choice you make.
 
 **Q: How does estate planning fit with tax planning and succession?**
-A: They work best together. We advise you on how your assets may pass to the next generation, what the tax consequences could be, and how your business plans fit with your family plans. We work with your attorney and financial advisor so each piece supports the others.
+A: They work best together. We advise you on how your assets may pass to the next generation, what the tax consequences could be, and how your business plans fit with your family plans. We work with your attorney and financial advisor so each piece supports the others. The earlier we start, the more choices you have.
 
-**Q: Do you offer a free consultation?**
-A: Yes. The first conversation is free. You describe your operation, we look at upcoming deadlines or decisions, and you leave with a clear next step. Whether you run a ranch, a restaurant, a real estate portfolio or a non-profit, use the contact page and expect a prompt reply.
+**Q: Can you help with drought deferrals and succession on a ranch?**
+A: A dry summer can force livestock sales earlier than planned, and federal tax rules may allow some of that income to be deferred. It depends on your herd, location and timing, so call before you sell. For succession, we map out who manages, who owns, how land, equipment and livestock move between generations, and how to treat heirs not involved in daily work.
 
-**Q: Can you help with drought deferrals on a ranch?**
-A: Drought can force livestock sales earlier than planned, and federal tax rules may allow some of that income to be deferred. Whether it applies depends on your herd, your location and your timing. Call before you sell, and we will review the facts with you rather than guess.
+**Q: How can a CPA help real estate agents and investors with taxes?**
+A: Commission income arrives unevenly, so a flat quarterly payment often misses. We estimate liability from your actual closings and expenses, such as mileage and marketing, and adjust through the year. For investors with a second or third property, we model the tax impact of buying, flipping, holding or exchanging before you commit.
 
-**Q: How can a CPA help real estate agents with estimated taxes?**
-A: Commission income arrives unevenly, so a flat quarterly payment often misses. We estimate liability from your actual closings and expenses, such as mileage and marketing, and adjust through the year. For investors, we model the tax impact of buying, flipping, holding or exchanging a property before you commit.
+**Q: Can you help restaurant owners capture tip credits?**
+A: Yes. We advise on tip credits and how they affect your tax position, along with sales tax compliance and a regular look at the profit and loss statement. Credit rules and amounts change, so we confirm current details against your actual records before you count on anything.
 
 **Q: Can you help a non-profit with Form 990 and state compliance?**
-A: Yes. We prepare Form 990 and 990-T and keep you compliant with state law, which protects your tax-exempt status. If a funder requires an audit, a filing was missed or a finance staff member leaves, call early. Clear financials for your board and funders are part of the work.
+A: Yes. We prepare Form 990 and 990-T and keep you compliant with state law, which protects your tax-exempt status. If a funder requires an audit, a filing was missed, the board turns over or a finance staff member leaves, call early. Clear financials for your board and funders are part of the work.
 
 <!-- block: cta-banner | variant: image-bg | image: laramie-cpa-consultation.jpg | alt: "CPA shaking hands with a client across a desk in a bright office" | query: "accountant client handshake office meeting" -->
-## Talk to our team before the next big decision
+## Talk before the next big decision
 
-The sooner we talk, the more options you have. [Schedule a consultation](/contact)
+The sooner we talk, the more options you have. We will take the time to walk you through it. [Book your free advisory consultation](/contact)
 
 ---
 ## SEO & AIO Metadata

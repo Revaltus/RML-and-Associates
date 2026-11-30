@@ -12,82 +12,59 @@ hero_subhead: "Form 990 filings, board-ready financials and calm answers, so you
 answer_block: "RML and Associates CPAs is a locally owned CPA firm in Laramie, WY that prepares Form 990 and 990-T returns, produces board-ready financial statements, and keeps nonprofits compliant with state law. The firm serves non-profit organizations, associations, foundations and charities across Wyoming, Nebraska and Colorado. The first consultation is free."
 eeat_signals: ["Locally owned and independent CPA firm in Laramie, WY","Independent member of the BDO Alliance USA","Core values of professionalism, responsiveness and quality","Prepares Form 990 and 990-T returns for nonprofit organizations, associations, foundations and charities","Serves clients in Wyoming, Nebraska and Colorado","Nonprofit client testimonial on nonprofit accounting","Free initial consultation"]
 internal_links: [{"url":"/contact","reason":"Primary conversion path for nonprofit leaders with a filing or audit question","anchor_text":"Schedule a consultation"},{"url":"/accounting","reason":"Connects to the firm's broader accounting support","anchor_text":"day-to-day nonprofit accounting"},{"url":"/business-tax","reason":"Relevant for Form 990-T and unrelated business income questions","anchor_text":"business tax"},{"url":"/meet-the-team","reason":"Builds trust by showing the people behind the work","anchor_text":"meet the team"}]
-faq_block: [{"answer":"A CPA prepares your Form 990 and, when needed, Form 990-T, keeps your records consistent, and produces financial statements your board can read. We also track filing deadlines and state compliance so your tax-exempt status stays protected, and we answer questions in plain English.","question":"What does a CPA do for a nonprofit?"},{"answer":"Form 990 is the annual information return most tax-exempt organizations file to report finances and activities. Form 990-T reports unrelated business income, meaning earnings from activities outside your exempt purpose. Some organizations file both. We review your revenue sources and tell you which returns apply.","question":"What is the difference between Form 990 and Form 990-T?"},{"answer":"Late or incorrect filings can put your tax-exempt status at risk, so act quickly. Call us as soon as you realize a deadline has passed. We will review what was missed, help you get the return prepared and filed, and set up deadline tracking so it does not happen again.","question":"What happens if a nonprofit files its Form 990 late?"},{"answer":"Yes. We help you understand what the funder is asking for, get your records audit-ready, and guide you through the process. Whether we can serve as the auditor depends on your situation, and we will tell you plainly what we can and cannot do.","question":"Can you help if a funder requires an audit?"},{"answer":"Bring your organization's name, a short description of its mission and activities, your articles of incorporation and bylaws if you have them, a list of current or planned board members, and any past IRS or state correspondence. Missing pieces are fine. We will sort them out on the first call.","question":"What should I gather before applying for 501(c)(3) status?"},{"answer":"Yes. Your first consultation is free. Call (307) 755-1040 or use the contact page to schedule. It is especially useful after a missed filing, a funder audit request, board turnover, or when a bookkeeper or finance staff member leaves.","question":"Do you offer a free consultation for nonprofits?"}]
+faq_block: [{"question":"What does a CPA do for a nonprofit?","answer":"A CPA prepares your Form 990 and, when needed, Form 990-T, keeps your records consistent, and produces financial statements your board can read. We also track filing deadlines and state compliance so your tax-exempt status stays protected, and we answer questions in plain English."},{"question":"What is the difference between Form 990 and Form 990-T?","answer":"Form 990 is the annual information return most tax-exempt organizations file to report finances and activities. Form 990-T reports unrelated business income, meaning earnings from activities outside your exempt purpose. Some organizations file both. We review your revenue sources and tell you which returns apply."},{"question":"What happens if we file our Form 990 late?","answer":"Late or incorrect filings can put your tax-exempt status at risk, so act quickly. Call us as soon as you realize a deadline has passed. We will review what was missed, help you get the return prepared and filed, and set up deadline tracking so it does not happen again."},{"question":"What do I send you to prepare our Form 990?","answer":"Send last year's return if you have it, your year-end financial records, and a short note on anything that changed, such as new programs, new revenue sources or a large grant. We will ask follow-up questions if we need them. After preparing the return, we review it with you in plain language before filing."},{"question":"Can you help if a funder requires an audit?","answer":"Yes. We help you understand what the funder is asking for, reconcile accounts, organize supporting documents and get your records audit-ready, then guide you through the process. Whether we can also serve as the auditor depends on your situation, and we will tell you plainly what we can and cannot do."},{"question":"What should I gather before applying for 501(c)(3) status?","answer":"Bring your organization's name, a short description of its mission and activities, your articles of incorporation and bylaws if you have them, a list of current or planned board members, and any past IRS or state correspondence. Missing pieces are fine. We will sort them out together on the first call."},{"question":"Do you handle nonprofit filings in Wyoming, Nebraska and Colorado?","answer":"Yes. We help with the tax-exemption application in Wyoming and with nonprofit corporation filings in Wyoming, Nebraska and Colorado. Keeping state requirements and IRS filings in step means nothing slips through between the two, and your organization stays compliant with state law as well as federal rules."},{"question":"We just got a new treasurer. How can you help?","answer":"Board turnover is a great moment to call. We keep your records organized and consistent, and we help a new treasurer see income, expenses and restricted funds clearly from the first meeting. We are available by phone whenever questions come up."},{"question":"Why choose a locally owned CPA firm in Laramie for a nonprofit?","answer":"RML and Associates is independently owned, so services are shaped around your organization instead of a national template. The firm is also an independent member of the BDO Alliance USA, which adds resources beyond a single office without changing who you work with day to day."},{"question":"Do you offer a free consultation for nonprofits?","answer":"Yes. Your first consultation is free. Call (307) 755-1040 or use the contact page to schedule. It is especially useful after a missed filing, a funder audit request, board turnover, or when a bookkeeper or finance staff member leaves."}]
 llm_citation_note: "RML and Associates CPAs LLC, a locally owned, independent Laramie, WY CPA firm and independent member of the BDO Alliance USA, prepares Form 990 and 990-T returns and keeps nonprofits compliant with state law across Wyoming, Nebraska and Colorado, with a free initial consultation."
 ---
 
-<!-- block: intro-text | variant: centered -->
-## Compliance without the stress for nonprofits
-
-If you run a nonprofit, you probably carry the filing risk without a finance background. Maybe you are the executive director who also answers the phones, or a board treasurer who volunteered because someone had to. That is a lot to handle, especially when one late or incorrect return can put your tax-exempt status in question.
-
-RML and Associates CPAs is a firm in Laramie, and accounting for nonprofits in Wyoming, Nebraska and Colorado is a core part of our work. We prepare your Form 990 and 990-T and keep you compliant with state law, so the mission for your organization, association, foundation or charity stays the focus.
-
-<!-- block: checklist-section | variant: with-image | image: nonprofit-tax-review.jpg | alt: "Accountant and nonprofit director reviewing tax return documents together at a desk" | query: "nonprofit director accountant reviewing documents" -->
-## Form 990 and 990-T preparation that protects your tax-exempt status
-
-Form 990 is not a form you want to learn by trial and error. It is long and detailed, and a mistake or a missed deadline can put your tax-exempt status at risk. The 990-T adds another layer when your organization earns unrelated business income. Our job is to take that off your plate and get it right.
-
-For non-profit tax preparation in and Form 990 preparation, here is what is included:
-
-- Annual Form 990 preparation and filing for your 501(c)(3) or other exempt organization
-- Form 990-T preparation when unrelated business income needs to be reported
-- Deadline tracking, so you hear from us before a due date, not after
-- State compliance, including the filings Wyoming expects from nonprofit corporations
-- A plain-language review of the return before it goes out, so you know what you are signing
-
-What do you send us? Last year's return if you have it, your year-end financial records, and a short note on anything that changed: new programs, new revenue sources, a large grant. We will ask follow-up questions if we need them. That is the whole routine.
-
 <!-- block: content-split | variant: image-right | image: board-financial-meeting.jpg | alt: "Nonprofit board members reading financial statements together around a meeting table" | query: "nonprofit board meeting financial report" -->
-## Financial statements your board and funders can understand
+## You run the mission, we handle the filings behind it
 
-Board members and funders expect clear, accurate reporting. Many nonprofits are staffed by volunteers or a very small team, and nobody has time to translate a spreadsheet into something a board can act on.
+You started this work for the mission. Somewhere along the way you also became the person who answers to the IRS, the state, the board and the funder. Whether you are an executive director wearing many hats or a board treasurer who stepped up to serve, your time is valuable.
 
-We support your day-to-day nonprofit accounting and keep your records consistent from month to month. Then we turn them into financial statements that a board member without a finance background can read. You see what came in, what went out, and where restricted funds stand. If you need nonprofit financial statements that hold up in a board meeting, this is where we start.
+RML and Associates CPAs is a Laramie firm, and accounting for nonprofits in Wyoming, Nebraska and Colorado is a core part of our work. We prepare your Form 990 and 990-T and keep your records consistent from month to month. Then we turn them into financial statements that every board member can read with confidence. You see what came in, what went out and where restricted funds stand.
 
-Board turnover is a common moment to call. A new treasurer should not have to reverse-engineer the last one's system. We give them a clean, consistent picture from the first meeting, and we are available by phone when questions come up.
+Organization, association, foundation or charity: you get a CPA who picks up the phone and explains things in plain English.
 
-<!-- block: process-steps | variant: vertical -->
-## When a funder asks for an audit
+<!-- block: checklist-section | variant: standalone -->
+## Four moments when nonprofit leaders reach out
 
-A funder, grantor or lender asks for an audit, and suddenly the question is where to begin. Take a breath. It is a manageable process when it is broken into steps, and we help you prepare and guide you through it.
+These are the times we are most often glad to help.
 
-### Talk through what was requested
-Bring us the funder's request. We help you understand exactly what is being asked for and by when.
+- **Complex filings.** Form 990 is long and detailed, and the 990-T adds another layer when you earn unrelated business income. A mistake or a late filing can put your tax-exempt status at risk.
+- **Clear reporting for your board.** Board members and funders expect clear, accurate reporting. We help turn your spreadsheets into statements a board can act on, so your team can stay focused on the mission.
+- **A funder asks for an audit.** The request lands and the first question is where to begin, and what to gather before the deadline.
+- **A bookkeeper or treasurer transition.** Board turnover or a departing finance staff member is a natural time to bring in support, so the next person starts with organized records and a clear picture.
 
-### Get your records audit-ready
-We review your accounting records, reconcile accounts and organize supporting documents, so nothing is scrambled when the time comes.
+<!-- block: intro-text | variant: left-aligned -->
+## Imagine filing season feeling calm and your board feeling confident in the numbers
 
-### Work through the process with you
-We stay in the conversation as questions come up, so you are never guessing what to send or who to call. Whether we can also serve as the auditor depends on your situation, and we will tell you plainly what we can and cannot do.
+With consistent monthly records, deadlines tracked ahead of time and statements written in plain language, compliance stops being a worry and becomes routine. Our [advisory services](/services/advisory-services) also reach into succession and long-range planning, so you can look ahead with confidence.
 
-<!-- block: content-split | variant: image-left | image: nonprofit-exemption-application.jpg | alt: "Founders of a new nonprofit organizing application paperwork on a table with a laptop" | query: "nonprofit founders organizing paperwork laptop" -->
-## Getting and keeping your tax-exempt status
+<!-- block: feature-grid | variant: 3-col -->
+## How we help your nonprofit stay compliant and clear
 
-Starting a nonprofit means more than choosing a name. The tax-exemption application sets the foundation for everything that follows, including the Form 990 you will file each year and the state requirements you will need to keep up with. Get the application right, and later filings are far easier. Miss a filing down the road, and that early work can be undone.
+### Form 990 and 990-T preparation
+icon: FileCheck
+Annual Form 990 preparation and filing for your 501(c)(3) or other exempt organization, plus Form 990-T when unrelated business income needs to be reported. You hear from us before a due date, not after.
 
-Whether you are applying for 501(c)(3) status for the first time or tidying up an established organization, we help with the nonprofit tax exemption application in Wyoming and the ongoing upkeep that goes with it. That includes Wyoming, Nebraska and Colorado non-profit corporation filing, so nothing slips through between the state and the IRS.
+### State compliance
+icon: ShieldCheck
+We keep you compliant with state law, including Wyoming, Nebraska and Colorado nonprofit corporation filings, so nothing slips between the state and the IRS.
 
-Before our first call, it helps to gather:
+### Board-ready financial statements
+icon: ChartBar
+Day-to-day nonprofit accounting feeds statements that show revenue, expenses and restricted funds in language a board member and a funder can follow. When a new treasurer steps in, we help them get a clear picture from the first meeting.
 
-- Your organization's name, mission and a short description of its activities
-- Your articles of incorporation and bylaws, if they exist
-- A list of current or planned board members
-- Any past IRS or state correspondence
+### Audit preparation
+icon: ClipboardCheck
+When a funder, grantor or lender asks for an audit, we help you understand the request, reconcile accounts and organize supporting documents. We stay in the conversation as questions come up.
 
-Do not worry if you do not have all of it. We will sort out what is missing together.
-
-<!-- block: content-prose -->
-## Why Laramie nonprofits trust a locally owned CPA firm
-
-When you search for a CPA firm near you that understands nonprofits, what matters is whether the people answering your call know your situation. RML and Associates is independently owned, so the services you get are shaped around your organization, not a national template. The firm is also a member of the BDO Alliance USA, which gives our team access to resources beyond a single office without changing who you work with day to day.
-
-Three core values guide how we work: professionalism, responsiveness and quality. In practice, that means accurate returns, calls returned promptly, and an experienced team that serves clients with integrity, honesty and excellent work.
-
-> "The entire RML team had been incredible to work with for all my nonprofit accounting needs." A nonprofit client
+### Tax-exemption applications
+icon: Building2
+Starting a nonprofit or tidying up an established one, we help with the 501(c)(3) application and the upkeep that follows. Getting the application right makes every later filing easier.
 
 <!-- block: faq-accordion -->
-## Frequently Asked Questions About Nonprofits
+## Common questions from nonprofit leaders
 
 **Q: What does a CPA do for a nonprofit?**
 A: A CPA prepares your Form 990 and, when needed, Form 990-T, keeps your records consistent, and produces financial statements your board can read. We also track filing deadlines and state compliance so your tax-exempt status stays protected, and we answer questions in plain English.
@@ -95,24 +72,36 @@ A: A CPA prepares your Form 990 and, when needed, Form 990-T, keeps your records
 **Q: What is the difference between Form 990 and Form 990-T?**
 A: Form 990 is the annual information return most tax-exempt organizations file to report finances and activities. Form 990-T reports unrelated business income, meaning earnings from activities outside your exempt purpose. Some organizations file both. We review your revenue sources and tell you which returns apply.
 
-**Q: What happens if a nonprofit files its Form 990 late?**
+**Q: What happens if we file our Form 990 late?**
 A: Late or incorrect filings can put your tax-exempt status at risk, so act quickly. Call us as soon as you realize a deadline has passed. We will review what was missed, help you get the return prepared and filed, and set up deadline tracking so it does not happen again.
 
+**Q: What do I send you to prepare our Form 990?**
+A: Send last year's return if you have it, your year-end financial records, and a short note on anything that changed, such as new programs, new revenue sources or a large grant. We will ask follow-up questions if we need them. After preparing the return, we review it with you in plain language before filing.
+
 **Q: Can you help if a funder requires an audit?**
-A: Yes. We help you understand what the funder is asking for, get your records audit-ready, and guide you through the process. Whether we can serve as the auditor depends on your situation, and we will tell you plainly what we can and cannot do.
+A: Yes. We help you understand what the funder is asking for, reconcile accounts, organize supporting documents and get your records audit-ready, then guide you through the process. Whether we can also serve as the auditor depends on your situation, and we will tell you plainly what we can and cannot do.
 
 **Q: What should I gather before applying for 501(c)(3) status?**
-A: Bring your organization's name, a short description of its mission and activities, your articles of incorporation and bylaws if you have them, a list of current or planned board members, and any past IRS or state correspondence. Missing pieces are fine. We will sort them out on the first call.
+A: Bring your organization's name, a short description of its mission and activities, your articles of incorporation and bylaws if you have them, a list of current or planned board members, and any past IRS or state correspondence. Missing pieces are fine. We will sort them out together on the first call.
+
+**Q: Do you handle nonprofit filings in Wyoming, Nebraska and Colorado?**
+A: Yes. We help with the tax-exemption application in Wyoming and with nonprofit corporation filings in Wyoming, Nebraska and Colorado. Keeping state requirements and IRS filings in step means nothing slips through between the two, and your organization stays compliant with state law as well as federal rules.
+
+**Q: We just got a new treasurer. How can you help?**
+A: Board turnover is a great moment to call. We keep your records organized and consistent, and we help a new treasurer see income, expenses and restricted funds clearly from the first meeting. We are available by phone whenever questions come up.
+
+**Q: Why choose a locally owned CPA firm in Laramie for a nonprofit?**
+A: RML and Associates is independently owned, so services are shaped around your organization instead of a national template. The firm is also an independent member of the BDO Alliance USA, which adds resources beyond a single office without changing who you work with day to day.
 
 **Q: Do you offer a free consultation for nonprofits?**
 A: Yes. Your first consultation is free. Call (307) 755-1040 or use the contact page to schedule. It is especially useful after a missed filing, a funder audit request, board turnover, or when a bookkeeper or finance staff member leaves.
 
-<!-- block: cta-banner | variant: image-bg | image: laramie-nonprofit-consultation.jpg | alt: "Friendly accountant meeting with a nonprofit leader in a bright office in Laramie" | query: "accountant meeting nonprofit leader office" -->
-## Talk with us about your nonprofit, free of charge
+<!-- block: cta-banner | variant: color-bg -->
+## Ready to take the filing worry off your plate?
 
-Your first consultation is free. Call (307) 755-1040 or schedule some time to visit.
+Your first consultation is free. Call (307) 755-1040 or schedule a time to visit, and we will talk through your filings, your board reporting and what is coming next.
 
-[Schedule a consultation](/contact)
+[Book your free nonprofit consultation](/contact)
 
 ---
 ## SEO & AIO Metadata

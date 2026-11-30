@@ -39,7 +39,7 @@ We prepare your [personal income tax](/personal-income-tax) return alongside the
 
 You get accurate, on-time returns, filed electronically with direct deposit for any refund. If you need more time, we file the extension. We also calculate your estimated tax payments, so you are paying based on what the practice is earning now, not a guess from last year. Income that swings by month is exactly why those estimates matter.
 
-<!-- block: content-split | variant: image-right | image: practice-financial-planning.jpg | alt: "Two accountants and a practice owner reviewing financial reports on a laptop in an office" | query: "accountants reviewing financial reports with client" -->
+<!-- block: feature-grid | variant: 4-col -->
 ## Accounting and advisory that helps you plan ahead
 
 We look ahead so you can plan with confidence. For a professional service business, that means knowing whether you can hire another associate, replace the equipment or open a second location before you commit, not after.
@@ -48,10 +48,10 @@ That starts with clean, timely [accounting](/accounting). When your financials a
 
 Every professional service business earns a little differently, so we tailor the accounting and advisory work to yours:
 
-- **Attorneys:** Income often follows the cases you close and the bills you send. Clean monthly books and profit and loss statements show what the firm actually earned, so you can plan partner draws, estimated taxes and staffing with real numbers.
-- **Engineers:** Project-based work means revenue comes in waves. Budgeting and forecasting help you see how busy seasons and slower stretches affect cash, and whether it is the right time to add a hire, software or equipment.
-- **Mental health therapists:** Whether you are in solo practice or a group, income depends on sessions held and payments received. Current books and online accounting setup make it easier to see where the practice stands and to plan before you add office space or another clinician.
-- **Medical professionals:** Income for doctors depends on patient visits, insurance payments and what comes in from patients, and the timing rarely lines up with your expenses. Clean monthly books and profit and loss statements show what the practice actually earned, so you can plan estimated taxes, staffing and equipment purchases with real numbers.
+- **Attorneys:** Clean monthly books and profit and loss statements show what the firm actually earned, so you can plan partner draws, estimated taxes and staffing.
+- **Engineers:** Budgeting and forecasting show how busy seasons and slower stretches affect cash, and when to add a hire, software or equipment.
+- **Mental health therapists:** Current books and online accounting make it easy to see where your solo or group practice stands before you add space or another clinician.
+- **Medical professionals:** Clean monthly books and profit and loss statements show what the practice earned, even when insurance and patient payments arrive on a different schedule than expenses.
 
 Whatever your field, call us and tell us how your business works. We will take the time to walk you through your numbers and make sure they make sense.
 

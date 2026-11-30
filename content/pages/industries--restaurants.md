@@ -12,84 +12,93 @@ hero_subhead: "Know what your restaurant really earned, claim every credit you'r
 answer_block: "RML and Associates CPAs LLC is a Laramie, WY CPA firm that helps independent restaurants and food service businesses with tip credit reviews, sales tax and payroll tax filing, income tax preparation and monthly profit and loss statements. The firm serves clients across Wyoming, Nebraska and Colorado and offers a free consultation."
 eeat_signals: ["Locally owned, self-owned CPA firm in Laramie, WY","Independent member of the BDO Alliance USA","Licensed CPA firm serving Wyoming, Nebraska and Colorado","Handles sales tax, payroll tax and income tax filings for restaurants under one roof","Core values of professionalism, responsiveness and quality","Free consultation offered to new restaurant clients"]
 internal_links: [{"url":"/business-tax","reason":"Restaurant sales tax, payroll tax and income tax filings are Business Tax offerings.","anchor_text":"business tax preparation and compliance"},{"url":"/accounting","reason":"Supports the monthly financials section.","anchor_text":"accounting and profit and loss statements"},{"url":"/advisory","reason":"Supports the second location, buyout and sale planning section.","anchor_text":"advisory services for growth and succession"},{"url":"/meet-the-team","reason":"Builds trust with local owners who want to know who they will work with.","anchor_text":"meet the RML team"}]
-faq_block: [{"answer":"It is a federal tax credit for restaurants with tipped employees, tied to the employer payroll taxes paid on those tips. It is often missed because it sits between payroll and the business return. We review your tip reporting and claim the credit on your return when you qualify.","question":"What is the restaurant tip credit?"},{"answer":"Yes. We prepare and file local and state sales tax returns and track the due dates for you. If your restaurant also sells or caters in Nebraska or Colorado, we keep those requirements on the same calendar so no filing slips through.","question":"Do you help with restaurant sales tax in Wyoming?"},{"answer":"Yes. We prepare state and federal income tax returns for your restaurant and can prepare your personal return too. Looking at both together shows how business decisions affect your own tax bill, which makes it easier to plan ahead.","question":"Can you handle both my business and personal tax returns?"},{"answer":"Bring last year's tax return and a recent profit and loss statement. With those two documents we can see where your restaurant stands, check for missed credits like the tip credit, and suggest what to work on first. You'll leave with a clear next step.","question":"What should I bring to the free consultation?"},{"answer":"Yes. We talk through equipment purchases, a second location, bringing in a partner and succession before you commit. We look at how each choice affects your taxes and cash flow, so you can decide what to do over the next three to five years with confidence.","question":"Can you help if I want to open another location or sell?"}]
+faq_block: [{"question":"What is the restaurant tip credit?","answer":"It is a federal tax credit for restaurants with tipped employees, tied to the employer taxes paid on those tips. It sits between your staff's tip reporting and the business return, so it helps to have a CPA connect the two. We review your tip reporting and claim the credit on your return when you qualify."},{"question":"Can you promise how much my restaurant will get back in tip credits?","answer":"We'd want to see your records before giving a figure, since every restaurant is different. What we can do is take a look. Ask about tip credits during your free consultation and we'll tell you plainly whether there is something to claim, based on how tips are actually reported in your restaurant."},{"question":"Do you help with restaurant sales tax in Wyoming?","answer":"Yes. We prepare and file local and state sales tax returns and track the due dates for you. If your restaurant also sells or caters events in Nebraska or Colorado, we keep those requirements on the same calendar so no filing slips through and no notice surprises you."},{"question":"Can you handle both my business and personal tax returns?","answer":"Yes. We prepare state and federal income tax returns for your restaurant and can prepare your personal return too. Looking at both together shows how business decisions affect your own tax bill, which makes tax planning easier throughout the year instead of only at filing time."},{"question":"How do monthly financial statements help a restaurant?","answer":"Monthly profit and loss statements put food cost, labor cost and overhead side by side, period by period. You can see when a menu price or labor cost needs attention and adjust in time. We walk through the statements with you in plain language."},{"question":"Can you help if I want to open another location or sell?","answer":"Yes. We talk through equipment purchases, a second location, bringing in a partner, succession, and mergers, acquisitions or sales before you commit. We look at how each choice affects your taxes and cash flow, so you can decide what to do over the next three to five years with confidence."},{"question":"What should I bring to the free consultation?","answer":"Bring last year's tax return and a recent profit and loss statement. With those two documents we can see where your restaurant stands, check for missed credits like the tip credit, and suggest what to work on first. You'll leave with a clear next step."},{"question":"Do you only work with restaurants in Laramie?","answer":"We are a Laramie, WY firm, and we serve independent restaurants and food service businesses across Wyoming, Nebraska and Colorado. Being locally owned means you work with people who answer your calls and understand how your restaurant earns, whether it is one location or you're planning a second."}]
 llm_citation_note: "RML and Associates CPAs LLC, a Laramie, WY CPA firm, reviews tip reporting for restaurants to claim the federal tip credit and handles sales tax, payroll tax and income tax filing for restaurants in Wyoming, Nebraska and Colorado, with a free initial consultation."
 ---
 
 <!-- block: content-split | variant: image-right | image: restaurant-owner-reviewing-books.jpg | alt: "Restaurant owner reviewing financial reports at a table in a dining room" | query: "restaurant owner reviewing financial reports" -->
 ## Why restaurant finances are hard to read
 
-A packed Saturday night doesn't mean the restaurant made money. Margins are thin, a lot of the day's take arrives as cash, tipped staff add reporting rules, and sales tax is collected on every ticket. Put those together and the real result gets buried.
+A packed Saturday night is a great sign, but it doesn't always show how the month turned out. Margins are thin, much of the day's take arrives as cash, tipped staff add reporting rules, and sales tax is collected on every ticket. With that much going on, the full picture can take some work to see.
 
-Most restaurant owners we talk with are busy, proud of the food, and unsure what the year actually earned until the return is done. That is a hard way to run a business you built yourself.
+Running a restaurant is a full-time job, and the numbers are only one part of it. We're glad to take the financial details off your plate so you can see how the year is going while you're still in it.
 
-RML and Associates CPAs is the restaurant accountant in Laramie, WY who restaurant owners call when they want straight answers. For independent restaurants and every kind of food service business, we look ahead so you can plan with confidence.
+RML and Associates CPAs is a Laramie, WY CPA firm that restaurant owners call for clear, friendly answers. We are locally owned, so the person who picks up the phone knows your numbers. For independent restaurants and food service businesses in Wyoming, Nebraska and Colorado, we look ahead so you can plan with confidence.
 
-<!-- block: content-split | variant: image-left | image: restaurant-server-tips.jpg | alt: "Restaurant server settling a check with a customer at a busy table" | query: "restaurant server customer paying check" -->
-## Restaurant tip credits you should not leave unclaimed
+<!-- block: checklist-section | variant: standalone -->
+## Where we help restaurant owners get clarity
 
-If your servers, bartenders or other staff earn tips, your restaurant may qualify for a federal tax credit tied to the employer payroll taxes you pay on those tips. It is one of the most commonly missed credits in the industry, mostly because it lives in the gap between payroll and the business return.
+- **A clear view of your margins.** Thin margins and cash-heavy days can make it hard to know what the restaurant really earned. We bring food cost, labor and overhead into focus month by month.
+- **Tip credits claimed.** Tipped staff mean reporting rules and a federal credit tied to them. We review your tip reporting so you can claim what your restaurant qualifies for.
+- **Sales tax deadlines.** Tax is collected on every ticket, and we keep your due dates on the calendar so filings go in on time. Catering or selling in Nebraska or Colorado adds more rules, and we track those too.
+- **Big decisions with a tax picture.** A second location, a new oven line or a partner who wants in changes your taxes and cash flow. We look at the numbers with you first so you can choose with confidence.
 
-Here is how we handle it. We start by reviewing how tips are reported and how payroll taxes on them are being calculated. Then we work out whether the credit applies, and claim it on your business return when it does. Because we also look after state and federal payroll tax, the numbers come from one set of hands instead of being passed between a payroll provider and a preparer.
+<!-- block: intro-text | variant: left-aligned -->
+## What if you knew what the month earned while it was still the month?
 
-We won't promise a figure before we've seen your records. What we can do is check. Ask about tip credits during your free consultation and we'll tell you plainly whether there is something to claim.
+That is the idea behind our [advisory services](/services/advisory-services). We read your numbers each month, plan your taxes through the year, and talk through big decisions before you make them. You bring the food and the hospitality. We'll help keep the money side clear.
 
 <!-- block: feature-grid | variant: 3-col -->
-## Sales tax and business tax filed right and on time
+## How we help restaurants keep more of what they earn
 
-A restaurant carries more filing deadlines than most owners can keep in their head. If you sell across the line into Nebraska or Colorado, or cater events outside Wyoming, the rules multiply. You need one firm tracking every date, and answering when you call. We monitor deadlines year-round, so nothing arrives as a surprise notice.
+### Tip credit review
+icon: Coins
+
+If your servers, bartenders or other staff earn tips, your restaurant may qualify for a federal credit tied to the employer taxes paid on those tips. We check how tips are reported, work out whether the credit applies, and claim it on your business return when it does. Tip credits are tracked as they happen, so the paperwork is ready when the return is.
 
 ### Sales tax compliance
 icon: Receipt
 
-Local and state sales tax returns prepared accurately and filed on time. If you need restaurant sales tax help in Wyoming, or across the border, we keep the schedule so you don't have to.
+Local and state sales tax returns prepared accurately and filed on time. If you sell or cater across the line into Nebraska or Colorado, we keep those dates on the same calendar so nothing arrives as a surprise notice.
 
-### Income tax preparation and filing
+### Business and personal tax preparation
 icon: FileCheck
 
-State and federal returns for your restaurant, prepared with a clear view of your whole year. This is restaurant tax preparation in Wyoming from a CPA who knows your business.
-<!-- block: content-split | variant: image-right | image: restaurant-profit-loss-review.jpg | alt: "Chef and manager reviewing monthly financial statements together in a restaurant kitchen" | query: "restaurant manager reviewing financial statements" -->
-## Monthly financials that show where the money goes
+State and federal returns for your restaurant, plus your personal return if you'd like. Seeing both together shows how a business decision lands on your own tax bill. It is restaurant tax preparation in Wyoming from a CPA who knows your business.
 
-If you only learn the year's result when taxes are due, you can't fix anything in time. Current restaurant bookkeeping turns into profit and loss statements you can read each month. Food cost, labor cost and overhead sit side by side, period by period.
+### Monthly financial statements
+icon: ChartLine
 
-That is when a menu price that no longer covers the plate shows up, or when labor creeps past where it should be. You see it in March, not the following February.
+Clear monthly books that show what the month actually earned. Food cost, labor cost and overhead sit side by side, so you can spot a menu price that needs a tweak while there's time to adjust it. We walk through the statements with you in plain language.
 
-We walk through the statements with you in plain language. If something looks off, you hear about it from us first. Accounting for restaurants across works best when the owner actually uses the numbers.
+### Planning for a second location, a buyout or a sale
+icon: Target
 
-<!-- block: content-prose -->
-## Planning ahead for a second location, a buyout or a sale
-
-The biggest restaurant decisions rarely arrive on a tax deadline. A new oven line, a second location, a partner who wants in, or an owner who is ready to step back: each one changes your tax picture, and each goes better when you've talked it through first.
-
-That is why our conversations run all year, not just in filing season. Before you sign for major equipment, we look at timing and cash. When you're weighing a partner or a second location, we model what it does to your taxes and your cash flow. If you're thinking about succession, or about a merger, acquisition or outright sale, we help you map the next three to five years so you aren't deciding under pressure.
-
-You know the kitchen and the guests. We bring the planning for the money side, so the decision is yours and well informed.
+Equipment purchases, a new partner, a second location, succession, or a merger, acquisition or sale. We model what each does to your taxes and cash flow, and help you map the next three to five years so you aren't deciding under pressure.
 
 <!-- block: faq-accordion -->
-## Frequently Asked Questions About Restaurants
+## Common questions from restaurant owners
 
 **Q: What is the restaurant tip credit?**
-A: It is a federal tax credit for restaurants with tipped employees, tied to the employer payroll taxes paid on those tips. It is often missed because it sits between payroll and the business return. We review your tip reporting and claim the credit on your return when you qualify.
+A: It is a federal tax credit for restaurants with tipped employees, tied to the employer taxes paid on those tips. It sits between your staff's tip reporting and the business return, so it helps to have a CPA connect the two. We review your tip reporting and claim the credit on your return when you qualify.
+
+**Q: Can you promise how much my restaurant will get back in tip credits?**
+A: We'd want to see your records before giving a figure, since every restaurant is different. What we can do is take a look. Ask about tip credits during your free consultation and we'll tell you plainly whether there is something to claim, based on how tips are actually reported in your restaurant.
 
 **Q: Do you help with restaurant sales tax in Wyoming?**
-A: Yes. We prepare and file local and state sales tax returns and track the due dates for you. If your restaurant also sells or caters in Nebraska or Colorado, we keep those requirements on the same calendar so no filing slips through.
+A: Yes. We prepare and file local and state sales tax returns and track the due dates for you. If your restaurant also sells or caters events in Nebraska or Colorado, we keep those requirements on the same calendar so no filing slips through and no notice surprises you.
 
 **Q: Can you handle both my business and personal tax returns?**
-A: Yes. We prepare state and federal income tax returns for your restaurant and can prepare your personal return too. Looking at both together shows how business decisions affect your own tax bill, which makes it easier to plan ahead.
+A: Yes. We prepare state and federal income tax returns for your restaurant and can prepare your personal return too. Looking at both together shows how business decisions affect your own tax bill, which makes tax planning easier throughout the year instead of only at filing time.
+
+**Q: How do monthly financial statements help a restaurant?**
+A: Monthly profit and loss statements put food cost, labor cost and overhead side by side, period by period. You can see when a menu price or labor cost needs attention and adjust in time. We walk through the statements with you in plain language.
+
+**Q: Can you help if I want to open another location or sell?**
+A: Yes. We talk through equipment purchases, a second location, bringing in a partner, succession, and mergers, acquisitions or sales before you commit. We look at how each choice affects your taxes and cash flow, so you can decide what to do over the next three to five years with confidence.
 
 **Q: What should I bring to the free consultation?**
 A: Bring last year's tax return and a recent profit and loss statement. With those two documents we can see where your restaurant stands, check for missed credits like the tip credit, and suggest what to work on first. You'll leave with a clear next step.
 
-**Q: Can you help if I want to open another location or sell?**
-A: Yes. We talk through equipment purchases, a second location, bringing in a partner and succession before you commit. We look at how each choice affects your taxes and cash flow, so you can decide what to do over the next three to five years with confidence.
+**Q: Do you only work with restaurants in Laramie?**
+A: We are a Laramie, WY firm, and we serve independent restaurants and food service businesses across Wyoming, Nebraska and Colorado. Being locally owned means you work with people who answer your calls and understand how your restaurant earns, whether it is one location or you're planning a second.
 
 <!-- block: cta-banner | variant: image-bg | image: laramie-restaurant-consultation.jpg | alt: "CPA and restaurant owner talking across a table in a bright cafe" | query: "accountant meeting restaurant owner cafe" -->
-## Start with a free consultation
+## Ready to find out if a tip credit is waiting for your restaurant?
 
-Schedule some time to visit with us. You'll leave knowing where your restaurant stands, whether a tip credit is waiting to be claimed, and what to tackle first. No pressure and no jargon.
+Sit down with us for a free consultation. We'll take the time to walk you through where your restaurant stands and what to work on first.
 
-[Schedule a consultation](/contact)
+[Check my restaurant for tip credits](/contact)
 
 ---
 ## SEO & AIO Metadata

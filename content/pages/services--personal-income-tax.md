@@ -23,28 +23,62 @@ Personal income tax preparation at RML and Associates comes down to two things: 
 
 Federal and state tax return filing is handled start to finish. Your return is filed electronically, and if you're owed a refund, direct deposit gets it to your bank account faster than a paper check. If you owe, you'll know the amount and the due date before you file.
 
-Need more time? Filing extensions and estimated tax calculations are part of the service, so a busy month doesn't leave you scrambling. Have a W-2, a stack of 1099s, or both? Bring them. The goal is a return that makes sense to you.
+Have a W-2, a stack of 1099s, or both? Bring them. The goal is a return that makes sense to you.
 
-<!-- block: content-prose -->
-## Do I still need to file in another state if Wyoming has no income tax?
+<!-- block: checklist-section | variant: standalone -->
+## What's included with your personal tax return
 
-Wyoming doesn't tax personal income at the state level, which leads some people to assume filing is simple. Sometimes it is. But income doesn't always stay inside the state line.
-
-Work a season in Colorado, own a rental in Nebraska, or run an operation that crosses a border, and another state may expect a return from you. RML and Associates serves clients across Wyoming, Nebraska and Colorado, so these questions come up all the time.
-
-Tax return preparation for individuals often starts with one plain question: where did your income come from? Answer that, and we'll tell you which returns you need to file. Rules vary by state and by situation, so ask before you assume.
+- Accurate, on-time federal and state returns prepared by a CPA
+- Electronic filing with direct deposit for refunds
+- Tax planning strategies built around your income and goals
+- Estimated tax calculations to keep quarterly payments close to what you owe
+- Filing extensions when you need more time
+- A clear look at what you owe, and when, before anything is filed
 
 <!-- block: content-split | variant: image-left | image: year-round-planning.jpg | alt: "Calendar and calculator on a desk beside a planning notebook" | query: "tax planning calendar calculator desk" -->
 ## How can I plan ahead so tax season holds no surprises?
 
 We look ahead so you can plan with confidence. For your personal return, that means a conversation before the year ends, not a bill in April.
 
-Planning strategies are built around your real numbers: your income, your deductions, your goals. Estimated tax calculations keep quarterly payments close to what you will owe. If you need more time, a filing extension is on the table.
+Planning strategies are built around your real numbers: your income, your deductions, your goals.
 
-The moments that cause the most trouble are big ones. A sale closes. You buy a second property. A flip pays off sooner than expected. Each can create a tax bill nobody saw coming.
+Call us while a big decision is still open. We'll talk through how it may affect your return, so you can decide with the full picture. We won't promise a savings number, because honest planning starts with your facts.
 
-Call us while the deal is still open. We'll talk through how the deal may affect your return, so you can decide with the full picture. We won't promise a savings number, because honest planning starts with your facts.
+<!-- block: feature-grid | variant: 3-col -->
+## Moments worth a planning call
 
+- **A sale closes or a flip pays off early.** Commission, sale and portfolio income can create a tax bill nobody saw coming. See our [real estate work](/industries/real-estate).
+- **A dry summer changes the herd plan.** Drought sales and a big fall sale can shift your tax picture. See our [agriculture clients](/industries/agriculture).
+- **Tip income and tip credits.** Tracking them as they happen keeps your paperwork ready. See our [restaurant clients](/industries/restaurants).
+
+### Self-employment or side business income
+icon: CheckCircle
+
+Navigating self-employment taxes, quarterly estimated payments, home office or equipment deductions, and depreciation rules.
+
+[[3](https://www.google.com/goto?url=CAESxwEBxCJF10S4Uoehg7Wmvb1er3a8Rhxz7sCHUp_-dzWMd-G7RsD72RAtJWSJv54lSe1YoDWezXAmtXRu95wvXa2u1si1XjqLltRA2sN4itc_ryalJI_57zZV4fZ1XPT7PdQ531cttjMf_mmcKje2M-sfveux1w2rYM3MJDfqcXdfsd69QtGRr6xGS2zAZKbOL00qD5yfYvbosItwnA0AOMR28k5bsE3a9zw7VPzu3lv-bhjMaHk4jyEKzkUa0943qVjiUNCzcLv5)
+
+### Major life events
+icon: CheckCircle
+
+Getting married, divorcing, welcoming a child, retiring, or losing a spouse—each affects filing status, credits, asset splits, or estate rules.
+
+[[3](https://www.google.com/goto?url=CAESZQHEIkXX3iqosE4mMgxMITve9DPmwgmZci-6b4ASUwzlwXzB2q1lRl4401N098Qro4FoMDO1QqppGhWaPXRPbXQUpOwDsAfoQ0HRxbF6NWr-qOvlaPMYrOOTkzm8wuX9AdnjB3dN)
+
+### Real estate transactions
+icon: CheckCircle
+
+Buying or selling a home for a significant gain, or renting out property where you must track expenses, rental income, and depreciation.
+
+### Complex investments or windfalls
+icon: CheckCircle
+
+Handling stock compensation, large capital gains or carryforward losses, trusts, or inheritances
+
+### IRS notices, audits or unfiled returns
+icon: CheckCircle
+
+Resolving back taxes, catching up on unfiled prior years, or having a professional represent you during an audit or disputehis item.
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Personal income tax
 
