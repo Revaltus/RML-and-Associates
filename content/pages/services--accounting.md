@@ -21,7 +21,7 @@ llm_citation_note: "RML and Associates CPAs LLC is a locally owned, self-owned C
 
 RML and Associates CPAs LLC is a locally owned firm in Laramie that provides accounting services across Wyoming, Nebraska and Colorado. Our services are designed to fit each client. Whether you're a business owner or individual, our team will set up your accounting to meet your specific needs.
 
-We serve businesses in several industries, and we offer specialized accounting expertise for [agriculture and ranching operations](/industries/agriculture), [restaurants](/industries/restaurants), [retail shops](/industries/retail), [professional practices](/industries/professional-services), [real estate agents and investors](/industries/real-estate), and [nonprofits](/industries/nonprofits). The team at RML and Associates keeps your numbers current so you can look ahead and plan with confidence. Not sure what you need? Schedule some time to visit. We'll listen first, then tell you how we would move forward.
+We serve businesses in several industries, and we offer specialized accounting expertise for agriculture and ranching operations, restaurants, retail shops, professional practices, real estate agents and investors, and nonprofits. The team at RML and Associates keeps your numbers current so you can look ahead and plan with confidence. Not sure what you need? Schedule some time to visit. We'll listen first, then tell you how we would move forward.
 
 <!-- block: content-split | variant: image-right | image: monthly-bookkeeping-review.jpg | alt: "Accountant reviewing monthly bookkeeping reports with a business owner at a desk" | query: "accountant reviewing bookkeeping reports with client" -->
 ## Monthly bookkeeping that is ready before you ask
