@@ -68,22 +68,6 @@ icon: Briefcase
 
 Professional service businesses run on time and trust, not on bookkeeping. We handle the monthly reconciling and reporting so you can see how your practice is doing and focus on your clients. Explore [accounting for professional ](/industries/professional-services)services.
 
-<!-- block: content-split | variant: image-right | image: cloud-accounting-migration.jpg | alt: "Accountant showing an owner online accounting software on a laptop screen" | query: "accountant cloud accounting software laptop client" -->
-## How do I move from desktop software to cloud accounting?
-
-Still running your accounting on an offline desktop application and wondering if it is time to move online? It may be, and the switch does not have to be stressful. We look at how your current file is set up, clean up old accounts, duplicates and uncleared items, then move your data to an online system. Before you go live, we check that your opening balances match, so your reports still tie out. You keep your history, your books stay accurate through the change, and we explain each step.
-
-<!-- block: checklist-section | variant: with-image-left | image: laramie-accounting-team.jpg | alt: "Smiling accounting team members talking with a client in a bright office" | query: "friendly accounting team meeting client office" -->
-## Why Laramie clients stay with us
-
-When you search for an accountant near you in Laramie, you want to know who is on the other end of the phone. Here is what you can count on:
-
-- Deep experience in tax preparation and bookkeeping for clients across Wyoming, Nebraska and Colorado
-- Independent membership in the BDO Alliance USA, with the freedom to build each client's accounting around their needs
-- Core values of professionalism, responsiveness and quality, in every email, call and deadline
-- An experienced team that serves clients with integrity and honesty, and does excellent work
-- Local ownership: you can [meet our team](/meet-the-team) and know who handles your questions
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Accounting and bookkeeping
 
