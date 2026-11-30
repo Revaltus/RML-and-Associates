@@ -25,17 +25,17 @@ llm_citation_note: "RML and Associates CPAs, a locally owned Laramie, WY CPA fir
 
 A closing lands in March, nothing in April, and two in May. If you're a real estate agent or broker paid on commission, you know the rhythm. The IRS still expects estimated tax payments on a schedule, whether or not your income follows one.
 
-We set your estimated payments around your actual closings and pending pipeline, not last year's total divided by four. When a big commission arrives, we adjust. When a slow stretch hits, we adjust again, so you aren't sending money you may need for marketing or rent.
+We set your estimated payments around your actual closings and pending pipeline, so they reflect how your year is really going. When a big commission arrives, we adjust. When a slow stretch hits, we adjust again, so you aren't sending money you may need for marketing or rent.
 
 The same goes for investors and landlords. A flip, a trade or a new rental changes your return, and we plan for it. If you need a real estate agent tax accountant in Wyoming, Nebraska or Colorado who starts with your calendar of closings, you're in the right place.
 
 <!-- block: checklist-section | variant: standalone -->
-## Where commission and rental income trip people up
+## Common tax questions for commission and rental income
 
-- **Estimated taxes that don't match your income.** Commission-based 1099 income is lumpy, so a flat quarterly payment is either too much in a slow month or too little after a big closing.
-- **Expenses nobody wrote down.** Mileage to showings, signs, photography, licensing and MLS fees, continuing education and the home office add up. They go under-deducted when they aren't recorded as they happen.
-- **A tax bill after the deal closes.** A flip sells or a building trades, and the tax result was never modeled. By then most of the choices are already made.
-- **Records that fall behind the portfolio.** A spreadsheet that worked for two rentals starts hiding problems at five, like a late payment or a repair coded to the wrong building.
+- **Estimated taxes that follow your income.** Commission-based 1099 income is uneven, so we shape quarterly payments around your closings to avoid paying too much in a slow month or too little after a big one.
+- **Expenses worth recording.** Mileage to showings, signs, photography, licensing and MLS fees, continuing education and the home office add up. We help you capture them as they happen so every legitimate deduction reaches your return.
+- **Clarity before the deal closes.** When a flip sells or a building trades, we can model the tax result ahead of time, while all of your options are still open.
+- **Records that grow with your portfolio.** A spreadsheet that works for two rentals can become harder to manage at five. We help you keep each payment and repair organized by building.
 
 <!-- block: intro-text | variant: left-aligned -->
 ## What if you knew the tax before the closing?
