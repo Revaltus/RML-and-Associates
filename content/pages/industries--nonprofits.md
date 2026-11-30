@@ -63,22 +63,6 @@ When a funder, grantor or lender asks for an audit, we help you understand the r
 icon: Building2
 Starting a nonprofit or tidying up an established one, we help with the 501(c)(3) application and the upkeep that follows. Getting the application right makes every later filing easier.
 
-<!-- block: testimonials | variant: featured -->
-## What nonprofit clients say
-
-> "The entire RML team had been incredible to work with for all my nonprofit accounting needs."
-
-A nonprofit client
-
-<!-- block: content-split | variant: image-left | image: nonprofit-tax-review.jpg | alt: "Accountant and nonprofit director reviewing tax return documents together at a desk" | query: "nonprofit director accountant reviewing documents" -->
-## A simple routine, with a real person on the phone
-
-It starts with a free consultation. After that, you send last year's return if you have it, your year-end financial records and a short note on anything that changed: a new program, a new revenue source, a large grant. We ask follow-up questions if we need them, and we review each return with you in plain language before it goes out.
-
-Because RML and Associates is locally owned, the same people know your organization year after year. Our core values are professionalism, responsiveness and quality.
-
-[See what is included](/services)
-
 <!-- block: faq-accordion -->
 ## Common questions from nonprofit leaders
 
