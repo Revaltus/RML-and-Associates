@@ -17,7 +17,7 @@ llm_citation_note: "RML and Associates CPAs LLC is a locally owned, independent 
 ---
 
 <!-- block: intro-text | variant: centered -->
-## A Laramie CPA firm that handles your business taxes year-round
+## A CPA firm that handles your business taxes year-round
 
 RML and Associates CPAs LLC provides business tax preparation in Laramie, WY, for businesses, farms and ranches across Wyoming, Nebraska and Colorado. We prepare state and federal returns, handle sales tax filings, and track deadlines year-round so filings are accurate and on time.
 
@@ -49,9 +49,9 @@ icon: Building
 State and federal corporate returns prepared and filed on time for businesses in Laramie, across Wyoming, and in Nebraska and Colorado.
 
 <!-- block: content-split | variant: image-right | image: business-tax-calendar.jpg | alt: "Accountant marking filing deadlines on a desk calendar beside tax documents" | query: "accountant desk calendar tax deadlines" -->
-## Sales tax filings done right and on time
+## Tax filings done right and on time
 
-Missed or inconsistent filings are how penalties and stress sneak into a good year. Local and state sales tax compliance are part of your business tax work with us, and we keep the calendar so you don't have to.
+Missed or inconsistent filings are how penalties and stress sneak into a good year. Compliance is part of your business tax work with us, and we keep the calendar so you don't have to.
 
 Business tax filing deadlines in Wyoming, Nebraska and Colorado go on our schedule, so you can plan ahead with confidence. Accurate profit and loss statements sit underneath it all. When the numbers are right all year, the returns are right too.
 
@@ -106,11 +106,13 @@ Your business return is one piece of your full picture. Our [personal income tax
 ## Why do Laramie businesses trust RML and Associates?
 
 - Locally owned, so service fits your business rather than a corporate template
+
 - Independent member of the BDO Alliance USA
+
 - Years of experience in tax preparation and bookkeeping
 
-
 - Core values of professionalism, responsiveness and quality
+
 - A free consultation before you commit to anything
 
 <!-- block: faq-accordion -->
