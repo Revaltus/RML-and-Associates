@@ -43,13 +43,6 @@ We're glad to be part of your planning all year long, so decisions are made with
 
 Megan Hanneman, CGMA, brings budgeting and forecasting experience for owners and management teams who want numbers they can steer by. Our [agriculture](/industries/agriculture), [real estate](/industries/real-estate), [restaurant](/industries/restaurants) and [nonprofit](/industries/nonprofits) clients get the same unhurried conversation.
 
-<!-- block: testimonials | variant: featured -->
-## What a non-profit client says
-
-> "The entire RML team had been incredible to work with for all my nonprofit accounting needs. They really care about making it as simple as possible."
-
-Non-profit client
-
 <!-- block: process-steps | variant: vertical -->
 ## How a free consultation works
 
