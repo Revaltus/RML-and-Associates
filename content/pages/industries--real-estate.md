@@ -16,7 +16,7 @@ hero_headline: "Commission income without the tax surprise"
 answer_block: "RML and Associates CPAs is a locally owned Laramie, WY CPA firm that works with real estate agents, brokers, landlords, developers and investors acorss Wyoming, Nebraska and Colorado. We set estimated payments around your closings, model the tax impact of buying, flipping, holding or exchanging a property before you commit, and prepare your federal and state returns. "
 eeat_signals: ["Locally owned and self-owned Laramie, WY CPA firm serving Wyoming, Nebraska and Colorado","Independent member of the BDO Alliance USA","Core values of professionalism, responsiveness and quality","Federal and state returns prepared through Business Tax and Personal Income Tax services","Advises on moving from desktop accounting software such as QuickBooks Desktop to cloud platforms","Free consultation offered before purchases, sales, flips or exchanges"]
 internal_links: [{"url":"/business-tax","reason":"Rental and brokerage income is reported through business tax preparation and compliance.","anchor_text":"business tax"},{"url":"/personal-income-tax","reason":"Landlords and investors need personal returns prepared alongside property reporting.","anchor_text":"personal income tax"},{"url":"/accounting","reason":"Connects the portfolio record-keeping section to the firm's accounting page.","anchor_text":"accounting"},{"url":"/meet-the-team","reason":"Supports the credibility section with the people behind the firm.","anchor_text":"meet the team"}]
-faq_block: [{"answer":"Agents paid on 1099 commission generally owe federal estimated payments each quarter. Instead of splitting last year's total into four, we base payments on your closed deals and pending pipeline, then adjust after big commissions or slow stretches. That keeps you from overpaying in thin months or facing a bill in April.","question":"How do real estate agents handle estimated taxes on commission income?"},{"answer":"A 1031 exchange lets an investor defer capital gains tax on the sale of investment real estate by reinvesting the proceeds in like-kind property. The rules are strict: you must identify a replacement within 45 days and close within 180, using a qualified intermediary. We compare it against selling outright before you list.","question":"What is a 1031 exchange and when does it make sense?"},{"answer":"Landlords need rent collected, repairs, insurance, mortgage interest, and property taxes tracked by property, plus purchase details so depreciation can be calculated for each building. With clean year-end numbers, we prepare accurate federal and state returns and show how each added property changes your result.","question":"What do landlords need for their tax return?"},{"answer":"Common categories include mileage to showings, marketing and signage, licensing and MLS fees, continuing education, and a qualifying home office. Deductibility depends on your facts, so we review your records and tell you what to track going forward. Tracking them as they happen matters more than any single category.","question":"Which expenses should a real estate agent track?"},{"answer":"Yes. RML is based in Laramie and serves clients across Wyoming, Nebraska and Colorado. If your rentals or deals cross state lines, we prepare the federal and state returns together so nothing is missed. ","question":"Do you work with real estate clients outside Laramie?"}]
+faq_block: [{"question":"How do real estate agents handle estimated taxes on commission income?","answer":"Agents paid on 1099 commission generally owe federal estimated payments each quarter. Instead of splitting last year's total into four, we base payments on your closed deals and pending pipeline, then adjust after big commissions or slow stretches. That keeps you from overpaying in thin months or facing a large bill in April."},{"question":"What is a 1031 exchange and when does it make sense?","answer":"A 1031 exchange lets an investor defer capital gains tax on the sale of investment real estate by rolling the proceeds into like-kind property. The rules are strict: identify a replacement within 45 days, close within 180, and use a qualified intermediary to hold the funds. We compare it against selling outright before you list."},{"question":"Which expenses should a real estate agent track?","answer":"Common categories include mileage to showings, marketing and signage, photography, licensing and MLS fees, continuing education, and a qualifying home office. Deductibility depends on your facts, so we review your records and tell you what to track going forward. Recording them as they happen matters more than any single category."},{"question":"What do landlords need for their tax return?","answer":"Landlords need rent collected, repairs, insurance, mortgage interest and property taxes tracked by property, plus purchase details so depreciation can be calculated for each building. With clean year-end numbers, we prepare accurate federal and state returns and show how each added property changes your result."},{"question":"Can you help with landlord tax preparation and real estate depreciation in Laramie?","answer":"Yes. We prepare rental returns for landlords in Laramie and across Wyoming, reporting each property separately and calculating depreciation building by building. We keep those records so a future sale doesn't catch you off guard, and we walk you through what changed from last year and why."},{"question":"What is property management accounting, and who needs it?","answer":"Property managers and developers need each property or project kept separate, so one building's repairs or one project's costs never blur into another's. That is the heart of property management accounting. It makes your reports clearer and gives your tax return and any purchase or sale planning accurate figures to start from."},{"question":"Can you move us from QuickBooks Desktop to an online platform?","answer":"Yes. If your rental or property records still live in desktop software, we help clients move from QuickBooks Desktop to online platforms. The goal is current records that are easy to share and track by property. Our accounting team can also keep your monthly bookkeeping organized once you've moved."},{"question":"Do you work with real estate clients outside Laramie?","answer":"Yes. We're based in Laramie and serve clients across Wyoming, Nebraska and Colorado. If your rentals or deals cross state lines, we prepare the federal and state returns together so nothing is missed. Your first consultation is free, so you can bring your current numbers and start there."}]
 llm_citation_note: "RML and Associates CPAs, a locally owned Laramie, WY CPA firm, models the tax impact of buying, flipping, holding or exchanging a property before closing, sets estimated payments around agents' commission income, and prepares federal and state returns for landlords and investors across Wyoming, Nebraska and Colorado."
 ---
 
@@ -27,66 +27,96 @@ A closing lands in March, nothing in April, and two in May. If you're a real est
 
 We set your estimated payments around your actual closings and pending pipeline, not last year's total divided by four. When a big commission arrives, we adjust. When a slow stretch hits, we adjust again, so you aren't sending money you may need for marketing or rent.
 
-Then there are the expenses. Mileage to showings, signs and photography, licensing and MLS fees, continuing education, the home office where you write offers at 9 p.m. These costs go untracked and under-deducted because nobody wrote them down when they happened. We show you what to record, and we make sure the legitimate ones reach your return. If you need a real estate agent tax accountant in Wyoming, Nebraska or Colorado who starts with your calendar of closings, you want RML and Associates.
+The same goes for investors and landlords. A flip, a trade or a new rental changes your return, and we plan for it. If you need a real estate agent tax accountant in Wyoming, Nebraska or Colorado who starts with your calendar of closings, you're in the right place.
 
-<!-- block: content-prose -->
-## Know the tax impact before you close
+<!-- block: checklist-section | variant: standalone -->
+## Where commission and rental income trip people up
 
-The call usually comes after the closing. A flip sold, a building traded, a long-held lot finally under contract, and then a tax bill nobody modeled. By then most of the choices are already made.
+- **Estimated taxes that don't match your income.** Commission-based 1099 income is lumpy, so a flat quarterly payment is either too much in a slow month or too little after a big closing.
+- **Expenses nobody wrote down.** Mileage to showings, signs, photography, licensing and MLS fees, continuing education and the home office add up. They go under-deducted when they aren't recorded as they happen.
+- **A tax bill after the deal closes.** A flip sells or a building trades, and the tax result was never modeled. By then most of the choices are already made.
+- **Records that fall behind the portfolio.** A spreadsheet that worked for two rentals starts hiding problems at five, like a late payment or a repair coded to the wrong building.
 
-We run the numbers first. Before you commit, we model the tax result of buying, flipping, holding or exchanging a property, side by side, using your real income and your basis in the property. You see what each path leaves you after federal and state tax, and you decide with that in hand.
+<!-- block: intro-text | variant: left-aligned -->
+## What if you knew the tax before the closing?
 
-A 1031 exchange belongs in that comparison when you're selling investment real estate. Done correctly, it defers capital gains tax by rolling the proceeds into like-kind property. It also brings hard deadlines, 45 days to identify a replacement and 180 days to close, and a qualified intermediary who must hold the funds. We lay it next to a straight sale and a long-term hold so you can see whether deferral beats cash in hand for your situation. Not every deal is a fit, and we'll tell you when it isn't.
+You can. We model the tax result of buying, flipping, holding or exchanging a property using your real income and your basis, so you decide with the numbers in hand. It's part of our [advisory services](/advisory-services), and it works best when you call before you sign.
 
-If you're a portfolio investor or flipper weighing your next deal, bring us the numbers while there's still room to change the plan. That's the core of our 1031 exchange and investor work for Wyoming clients.
+<!-- block: feature-grid | variant: 3-col -->
+## Tax planning built around your closings and your portfolio
 
-<!-- block: checklist-section | variant: with-image-left | image: landlord-reviewing-rental-records.jpg | alt: "Landlord going over rental property records and a laptop at a kitchen table" | query: "landlord reviewing rental property paperwork" -->
-## Rental property tax preparation for landlords
+### Estimated payments set to your pipeline
+icon: Calendar
 
-The second or third rental changes your return more than the first one did. More addresses mean more income lines, more expenses to sort, and more depreciation to track. We prepare your federal and state returns as part of our [business tax](/business-tax) and [personal income tax](/personal-income-tax) work, so the pieces fit together.
+We base quarterly payments on closed deals and pending contracts, then adjust after a large commission or a slow stretch. You keep cash for marketing and rent, and April holds fewer surprises.
 
-- Rental income and expenses reported property by property, so each address shows its own result
-- Depreciation calculated for each building, with records kept so a future sale doesn't catch you off guard
-- Repairs, insurance, mortgage interest and property taxes sorted into the right categories
-- State returns handled alongside the federal return, including rentals you own in Colorado or Nebraska
-- A clear look at how your return shifts with every property you add
+### Expense tracking that fits an agent's week
+icon: Receipt
 
-If you need landlord tax preparation in Laramie, WY, or real estate depreciation tax help, we'll walk you through what changed from last year and why.
+We show you what to record: mileage, signage, licensing and MLS fees, continuing education and a qualifying home office. Then we make sure the legitimate ones reach your return.
 
-<!-- block: content-split | variant: image-right | image: property-books-on-laptop.jpg | alt: "Property manager checking rent and expense records by property on a laptop" | query: "property manager reviewing accounts laptop" -->
-## Books that keep pace as your portfolio grows
+### Deal modeling before you commit
+icon: TrendingUp
 
-Portfolios usually outgrow their records before their owners notice. A spreadsheet that worked for two rentals starts hiding problems at five: a late payment here, a repair coded to the wrong building there.
+Buy, flip, hold or exchange, side by side. You see what each path leaves you after federal and state tax. For investment property, we also weigh a 1031 exchange against a straight sale, and we'll tell you when it isn't a fit.
 
-Good rental property bookkeeping in Laramie, WY comes down to two things. Rent and expenses tracked by property, and year-end numbers you can trust. When those are right, your tax return starts from accurate figures, and any planning around a purchase or sale does too.
+### Rental property returns, address by address
+icon: Home
 
-Property managers and developers need one more layer: each property or project kept separate, so one building's repairs or one project's costs never blur into another's. That is the heart of property management accounting. If you're still on desktop software, we help clients move from QuickBooks Desktop to online platforms so your records are current and easy to share. See how our [accounting](/accounting) support works alongside your tax return.
+Income and expenses reported property by property, depreciation calculated for each building, and state returns prepared alongside the federal return, including rentals in Colorado or Nebraska. See our [business tax](/business-tax) and [personal income tax](/personal-income-tax) pages.
+
+### Books that keep pace as you add properties
+icon: Calculator
+
+Rent and expenses tracked by property, with each building or project kept separate. If you're still on desktop software, we help move QuickBooks Desktop to an online platform so your records stay current.
+
+<!-- block: testimonials | variant: featured -->
+## What clients say
+
+> "The entire RML team had been incredible to work with for all my nonprofit accounting needs."
+
+Nonprofit client
+
+<!-- block: content-split | variant: image-left | image: property-books-on-laptop.jpg | alt: "Property manager checking rent and expense records by property on a laptop" | query: "property manager reviewing accounts laptop" -->
+## How we work with agents and investors
+
+We're a locally owned Laramie CPA firm, so you talk with the people who prepare your return. We start with your current numbers, plan ahead of each deal, and keep your books and your tax return working from the same figures.
+
+Responsiveness is one of our core values. Call with a question before a closing and we'll walk you through it. See what our [accounting](/accounting) support includes alongside your tax return.
 
 <!-- block: faq-accordion -->
-## Frequently Asked Questions About Real estate
+## Common questions from real estate agents and investors
 
 **Q: How do real estate agents handle estimated taxes on commission income?**
-A: Agents paid on 1099 commission generally owe federal estimated payments each quarter. Instead of splitting last year's total into four, we base payments on your closed deals and pending pipeline, then adjust after big commissions or slow stretches. That keeps you from overpaying in thin months or facing a bill in April.
+A: Agents paid on 1099 commission generally owe federal estimated payments each quarter. Instead of splitting last year's total into four, we base payments on your closed deals and pending pipeline, then adjust after big commissions or slow stretches. That keeps you from overpaying in thin months or facing a large bill in April.
 
 **Q: What is a 1031 exchange and when does it make sense?**
-A: A 1031 exchange lets an investor defer capital gains tax on the sale of investment real estate by reinvesting the proceeds in like-kind property. The rules are strict: you must identify a replacement within 45 days and close within 180, using a qualified intermediary. We compare it against selling outright before you list.
-
-**Q: What do landlords need for their tax return?**
-A: Landlords need rent collected, repairs, insurance, mortgage interest, and property taxes tracked by property, plus purchase details so depreciation can be calculated for each building. With clean year-end numbers, we prepare accurate federal and state returns and show how each added property changes your result.
+A: A 1031 exchange lets an investor defer capital gains tax on the sale of investment real estate by rolling the proceeds into like-kind property. The rules are strict: identify a replacement within 45 days, close within 180, and use a qualified intermediary to hold the funds. We compare it against selling outright before you list.
 
 **Q: Which expenses should a real estate agent track?**
-A: Common categories include mileage to showings, marketing and signage, licensing and MLS fees, continuing education, and a qualifying home office. Deductibility depends on your facts, so we review your records and tell you what to track going forward. Tracking them as they happen matters more than any single category.
+A: Common categories include mileage to showings, marketing and signage, photography, licensing and MLS fees, continuing education, and a qualifying home office. Deductibility depends on your facts, so we review your records and tell you what to track going forward. Recording them as they happen matters more than any single category.
+
+**Q: What do landlords need for their tax return?**
+A: Landlords need rent collected, repairs, insurance, mortgage interest and property taxes tracked by property, plus purchase details so depreciation can be calculated for each building. With clean year-end numbers, we prepare accurate federal and state returns and show how each added property changes your result.
+
+**Q: Can you help with landlord tax preparation and real estate depreciation in Laramie?**
+A: Yes. We prepare rental returns for landlords in Laramie and across Wyoming, reporting each property separately and calculating depreciation building by building. We keep those records so a future sale doesn't catch you off guard, and we walk you through what changed from last year and why.
+
+**Q: What is property management accounting, and who needs it?**
+A: Property managers and developers need each property or project kept separate, so one building's repairs or one project's costs never blur into another's. That is the heart of property management accounting. It makes your reports clearer and gives your tax return and any purchase or sale planning accurate figures to start from.
+
+**Q: Can you move us from QuickBooks Desktop to an online platform?**
+A: Yes. If your rental or property records still live in desktop software, we help clients move from QuickBooks Desktop to online platforms. The goal is current records that are easy to share and track by property. Our accounting team can also keep your monthly bookkeeping organized once you've moved.
 
 **Q: Do you work with real estate clients outside Laramie?**
-A: Yes. RML is based in Laramie and serves clients across Wyoming, Nebraska and Colorado. If your rentals or deals cross state lines, we prepare the federal and state returns together so nothing is missed. 
+A: Yes. We're based in Laramie and serve clients across Wyoming, Nebraska and Colorado. If your rentals or deals cross state lines, we prepare the federal and state returns together so nothing is missed. Your first consultation is free, so you can bring your current numbers and start there.
 
 <!-- block: cta-banner | variant: image-bg | image: laramie-real-estate-consultation.jpg | alt: "Accountant and real estate client talking over documents in a bright office" | query: "accountant meeting real estate client office" -->
-## Talk through your next deal with us first
+## Ready to know the tax impact before your next deal?
 
-Buying, selling, flipping or exchanging? Book your free consultation before you sign. Agents and landlords can bring their current numbers and we'll start from there. Call (307) 755-1040, or use the contact page to reach us.
+Buying, selling, flipping or exchanging? Bring your current numbers and we'll start there. Call (307) 755-1040 or reach us through the contact page.
 
-[Schedule a consultation](/contact)
-
+[Book a free pre-deal tax consultation](/contact)
 
 ---
 ## SEO & AIO Metadata
