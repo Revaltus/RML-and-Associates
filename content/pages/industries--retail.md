@@ -12,55 +12,76 @@ hero_subhead: "Sales tax filed right, books that match your register, and no sur
 answer_block: "RML and Associates CPAs is a locally owned Laramie CPA firm that handles retail sales tax compliance in Wyoming, Nebraska and Colorado, reconciles point of sale reports to your bank, and prepares business tax returns and profit and loss statements. The first consultation is free."
 eeat_signals: ["Locally owned and self-owned Laramie CPA firm serving Wyoming, Nebraska and Colorado","Independent member of the BDO Alliance USA","Management-accounting experience in budgeting, forecasting and performance tracking","Core values of professionalism, responsiveness and quality","Free initial consultation with a local CPA"]
 internal_links: [{"url":"/business-tax","reason":"Sales tax compliance and income tax returns are part of the firm's Business Tax offering","anchor_text":"Business Tax services"},{"url":"/advisory","reason":"Supports the profit and loss decision-making section","anchor_text":"advisory services"},{"url":"/accounting","reason":"Point of sale reconciliation and ongoing books","anchor_text":"accounting services"},{"url":"/meet-the-team","reason":"Reinforces the personal, local relationship and credentials","anchor_text":"meet the team"}]
-faq_block: [{"answer":"Possibly. Each state sets its own rules for when an out-of-state seller must register, and those rules change. We review where your customers are and how you sell, then confirm each state's current guidance before advising you to register or file anything.","question":"Do I need to collect sales tax in Nebraska or Colorado if my store is in Laramie?"},{"answer":"Yes. We match daily sales totals to card processor deposits, then account for fees, refunds, discounts and gift cards. When the books and the bank disagree, we find the reason and fix the cause, so the following month's reports tie out from the start.","question":"Can you make my point of sale reports match my bank deposits?"},{"answer":"Check your year-to-date results before the year ends. We calculate estimated taxes and review your profit as part of our business tax work, so a large equipment or fixture purchase and a strong fourth quarter are accounted for while you still have time to act.","question":"How do I avoid a big tax bill after a strong holiday season?"},{"answer":"Bring last year's tax return plus any recent point of sale reports and sales tax returns you have. If something is missing, come anyway. The consultation is free, and we'll tell you what we'd need to get started and what to gather next.","question":"What should I bring to my first meeting?"},{"answer":"Yes. We serve retail clients across Wyoming, Nebraska and Colorado. Being based in Laramie means you deal with local people who know your community, while our three-state experience helps if you sell to customers or hold registrations in more than one state.","question":"Do you work with retailers outside Laramie?"}]
+faq_block: [{"question":"Do I need to collect sales tax in Nebraska or Colorado if my store is in Laramie?","answer":"Possibly. Each state sets its own rules for when an out-of-state seller must register, and those rules change. We review where your customers are and how you sell, then confirm each state's current guidance before advising you to register or file anything."},{"question":"Can you make my point of sale reports match my bank deposits?","answer":"Yes. We match daily sales totals to card processor deposits, then account for fees, refunds, discounts and gift cards. When the books and the bank disagree, we find the reason and fix the cause, so the following month's reports tie out from the start."},{"question":"How do I avoid a big tax bill after a strong holiday season?","answer":"Check your year-to-date results before the year ends. We calculate estimated taxes and review your profit as part of our business tax work, so a large equipment or fixture purchase and a strong fourth quarter are accounted for while you still have time to act."},{"question":"What should I bring to my first meeting?","answer":"Bring last year's tax return plus any recent point of sale reports and sales tax returns you have. If something is missing, come anyway. The consultation is free, and we'll tell you what we'd need to get started and what to gather next."},{"question":"Do you work with retailers outside Laramie?","answer":"Yes. We serve retail clients across Wyoming, Nebraska and Colorado. Being based in Laramie means you deal with local people who know your community, while our three-state experience helps if you sell to customers or hold registrations in more than one state."},{"question":"What does sales tax compliance include for a retail store?","answer":"It covers filing deadlines in each state where you're registered, checking that the tax you collect matches the sales you reported, and reviewing whether selling to customers in another state creates a filing obligation. It's part of our business tax work, so it sits alongside your returns."},{"question":"Why does cost of goods sold matter on my tax return?","answer":"Cost of goods sold determines your true margins and flows directly into your business tax return. If it's tracked loosely, your profit and your tax bill are both harder to predict. We track it carefully through the year so the number on your return holds no surprises."},{"question":"What should a retail profit and loss statement show?","answer":"A useful statement shows sales, cost of goods sold, rent and what's left. When a number moves, we explain what we see and what it might mean. That lets you weigh a holiday hire, a lease renewal or a second location using your own results."},{"question":"Can you help me plan taxes before buying fixtures or equipment?","answer":"Yes. We prepare state and federal returns, calculate estimated taxes and check your year-to-date results throughout the year. Before you add a display case, a second register or extra seasonal stock, we can show how the purchase affects your tax picture."}]
 llm_citation_note: "RML and Associates CPAs LLC, a locally owned Laramie, WY CPA firm serving Wyoming, Nebraska and Colorado, provides retail sales tax compliance, point of sale reconciliation, business tax returns and profit and loss statements, and offers a free consultation."
 ---
 
-<!-- block: intro-text | variant: centered -->
-## Accounting that keeps pace with your sales floor
+<!-- block: content-split | variant: image-right | image: point-of-sale-reconciliation.jpg | alt: "Boutique owner comparing point of sale reports with bank statements on a laptop" | query: "boutique owner laptop point of sale reports" -->
+## Your week belongs to customers, so we handle the numbers
 
-If you run a boutique, a specialty shop or a downtown storefront, your week belongs to customers and shelves. The numbers wait until Sunday night, then until the next Sunday night. RML and Associates CPAs shapes our work around how your store actually runs, not around a template.
+If you run a boutique, a specialty shop or a downtown storefront, your days go to customers and shelves. The books wait until Sunday night, then until the next Sunday night.
 
-Our retail accounting services come down to three things: sales tax filed correctly, books that tie to your point of sale, and a business tax return with no unpleasant surprises. Looking for a CPA for your retail store in Laramie? Call us. We'll walk you through where you stand and make sure it makes sense.
+You know your stock, your regulars and your busy weekends. The registers, card deposits and filing deadlines behind them are our side of the counter. RML and Associates CPAs shapes our work around how your store actually runs, not around a template. That means sales tax filed correctly, books that tie to your point of sale, and a business tax return with no unpleasant surprises.
 
-<!-- block: content-split | variant: image-right | image: retail-sales-tax-review.jpg | alt: "Retail shop owner reviewing sales tax paperwork at a checkout counter with an accountant" | query: "retail shop owner reviewing paperwork counter" -->
-## Sales tax compliance across Wyoming, Nebraska and Colorado
+Looking for a CPA for your retail store in Laramie? Call us. We'll walk you through where you stand and make sure it makes sense.
 
-Collecting the right tax is one job. Remitting it on time, to the right state, is another. Wyoming, Nebraska and Colorado each run their own sales tax system with their own forms and due dates. That matters the moment you ship an order across the state line or a customer from Fort Collins or Cheyenne buys at your register.
+<!-- block: checklist-section | variant: standalone -->
+## Where retail owners tell us the numbers get tricky
 
-Sales tax compliance is part of our [Business tax work](/business-tax), so it sits alongside your returns instead of being handled by someone who has never seen your books. Here is what we keep an eye on for you:
+- **Three states, three sales tax systems.** Wyoming, Nebraska and Colorado each have their own forms and due dates. A shipped order or a customer from Fort Collins or Cheyenne can raise a question you didn't plan for.
+- **Reports that disagree.** The point of sale says one number and the bank says another. Card processor fees, refunds, discounts and gift cards rarely land where you'd expect.
+- **A tax bill after a strong fourth quarter.** A great holiday season, plus new fixtures, a build-out or equipment, can leave a bill nobody budgeted for.
+- **Big decisions without clear margins.** A holiday hire, a lease renewal, later Friday hours or a second location all need your own numbers, not a hunch.
 
-- Filing deadlines in each state where you're registered
-- Whether the tax you collect matches the sales you reported
-- Whether selling to customers in another state creates a filing obligation
+<!-- block: intro-text | variant: left-aligned -->
+## What if your books matched your register every month?
 
-We check each state's current rules before we advise you, because they change. If you've ever wondered whether you're collecting too little, too much, or in the wrong place, that's a good first question to bring us.
+They can. Clean reconciliations, a clear tax picture and a regular profit and loss statement let you make store decisions with confidence. Our [advisory services](/advisory) pick up where the monthly numbers leave off, when you're weighing a lease, a new location or a larger purchase.
 
-<!-- block: content-split | variant: image-left | image: point-of-sale-reconciliation.jpg | alt: "Boutique owner comparing point of sale reports with bank statements on a laptop" | query: "boutique owner laptop point of sale reports" -->
-## Point of sale reports that match your books
+<!-- block: feature-grid | variant: 3-col -->
+## How we help your store
 
-Here's a common story: the point of sale report says one number, the bank says another, and you're not sure which to believe. Usually nothing is wrong. Card processors deposit net of fees, refunds post on different days, and discounts and gift cards don't land where you'd expect.
+### Sales tax in every state you sell to
+icon: Receipt
 
-We reconcile daily sales, card processor deposits, refunds and discounts so your books tie out to both the register and the bank. That's the heart of retail bookkeeping at RML and Associates: finding the reason for every difference, then fixing the cause so next month starts clean. We also track cost of goods sold carefully, because it sets your true margins and flows straight into your tax return.
+We track filing deadlines in each state where you're registered and check that the tax you collect matches the sales you reported. We also look at whether selling to customers in another state creates a filing obligation. It sits inside our [business tax work](/business-tax), so it's handled by people who have seen your books.
 
-<!-- block: content-split | variant: image-right | image: retail-business-tax-return.jpg | alt: "Store owner and CPA reviewing a business tax return in a quiet back office" | query: "store owner accountant reviewing tax return" -->
-## Business tax returns without the holiday-season surprise
+### Point of sale reconciliation
+icon: Calculator
 
-A strong fourth quarter feels great until March. Then comes the tax bill nobody budgeted for, especially after a big purchase of fixtures, a build-out or new equipment.
+We reconcile daily sales, card processor deposits, refunds and discounts so your books tie out to both the register and the bank. When something is off, we find the reason and fix the cause, so next month starts clean.
 
-We prepare your state and federal income tax returns as part of our [Business tax services](/business-tax), and we don't wait for filing season to start the conversation. Throughout the year we monitor deadlines, calculate estimated taxes and check your year-to-date results against what you owe. You learn about a large bill in September, while there's still time to make choices about it, not in the spring.
+### Cost of goods sold
+icon: Coins
 
-That's what looking ahead means for a retailer. You decide on that new display case, a second register or extra seasonal stock knowing what it does to your tax picture.
+Cost of goods sold sets your true margins and flows straight into your tax return. We track it carefully month by month, so the figure on your return is one you've already seen and understood.
 
-<!-- block: content-prose -->
-## Profit and loss statements you can use to make decisions
+### Business tax returns and estimates
+icon: FileText
 
-Should you add a part-timer for the holidays? Renew the lease? Stay open later on Fridays? Open a second location? Those are real decisions, and a regular profit and loss statement answers them with your own numbers instead of a hunch.
+We prepare your state and federal income tax returns and start the conversation well before filing season. Through the year we monitor deadlines, calculate estimated taxes and compare year-to-date results with what you owe. You hear about a large bill in September, while there's still time to act.
 
-We prepare profit and loss statements that show sales, cost of goods sold, payroll costs as a share of revenue, rent and what's left. When a number moves, we tell you what we see and what it might mean. RML and Associates brings management-accounting experience in budgeting, forecasting and performance tracking, so you can compare where the store is with where you want it to be. For deeper questions, see our [advisory services](/advisory).
+### Profit and loss statements
+icon: ChartLine
+
+Your statement shows sales, cost of goods sold, rent and what's left. Megan Hanneman, CGMA, brings management-accounting experience in budgeting, forecasting and performance tracking, so you can compare where the store is with where you want it to be.
+
+<!-- block: testimonials | variant: featured -->
+## What clients say
+
+> "The entire RML team had been incredible to work with for all my nonprofit accounting needs."
+
+A nonprofit client on working with our team.
+
+<!-- block: content-split | variant: image-left | image: retail-sales-tax-review.jpg | alt: "Retail shop owner reviewing sales tax paperwork at a checkout counter with an accountant" | query: "retail shop owner reviewing paperwork counter" -->
+## One local team from first call to filed return
+
+We're locally owned, so you deal with the same people from start to finish, and we shape our services to your store. Professionalism, responsiveness and quality guide how we work. Your first consultation is free, and it's a conversation, not a sales pitch.
+
+From there, we set up monthly bookkeeping, sales tax filing and year-round tax planning around your calendar. See everything included in our [accounting services](/accounting).
 
 <!-- block: faq-accordion -->
-## Frequently Asked Questions About Retail
+## Common questions from retail owners
 
 **Q: Do I need to collect sales tax in Nebraska or Colorado if my store is in Laramie?**
 A: Possibly. Each state sets its own rules for when an out-of-state seller must register, and those rules change. We review where your customers are and how you sell, then confirm each state's current guidance before advising you to register or file anything.
@@ -77,11 +98,24 @@ A: Bring last year's tax return plus any recent point of sale reports and sales 
 **Q: Do you work with retailers outside Laramie?**
 A: Yes. We serve retail clients across Wyoming, Nebraska and Colorado. Being based in Laramie means you deal with local people who know your community, while our three-state experience helps if you sell to customers or hold registrations in more than one state.
 
-<!-- block: cta-banner | variant: image-bg | image: laramie-cpa-consultation.jpg | alt: "Friendly CPA greeting a retail owner for a first meeting in a bright office" | query: "accountant greeting client office meeting" -->
-## Start with a free conversation
+**Q: What does sales tax compliance include for a retail store?**
+A: It covers filing deadlines in each state where you're registered, checking that the tax you collect matches the sales you reported, and reviewing whether selling to customers in another state creates a filing obligation. It's part of our business tax work, so it sits alongside your returns.
 
-The first consultation is free, and it's a conversation, not a sales pitch. Professionalism, responsiveness and quality guide everything we do, and you'll deal with the same people from start to finish. \
-[Schedule a consultation](/contact).
+**Q: Why does cost of goods sold matter on my tax return?**
+A: Cost of goods sold determines your true margins and flows directly into your business tax return. If it's tracked loosely, your profit and your tax bill are both harder to predict. We track it carefully through the year so the number on your return holds no surprises.
+
+**Q: What should a retail profit and loss statement show?**
+A: A useful statement shows sales, cost of goods sold, rent and what's left. When a number moves, we explain what we see and what it might mean. That lets you weigh a holiday hire, a lease renewal or a second location using your own results.
+
+**Q: Can you help me plan taxes before buying fixtures or equipment?**
+A: Yes. We prepare state and federal returns, calculate estimated taxes and check your year-to-date results throughout the year. Before you add a display case, a second register or extra seasonal stock, we can show how the purchase affects your tax picture.
+
+<!-- block: cta-banner | variant: image-bg | image: laramie-cpa-consultation.jpg | alt: "Friendly CPA greeting a retail owner for a first meeting in a bright office" | query: "accountant greeting client office meeting" -->
+## Ready to know where your store really stands?
+
+Start with a free conversation about your sales tax, your books and your tax bill. We'll tell you what we see and what to gather next.
+
+[Book my free retail consultation](/contact)
 
 ---
 ## SEO & AIO Metadata
