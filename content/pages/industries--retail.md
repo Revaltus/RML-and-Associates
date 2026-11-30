@@ -19,19 +19,19 @@ llm_citation_note: "RML and Associates CPAs LLC, a locally owned Laramie, WY CPA
 <!-- block: content-split | variant: image-right | image: point-of-sale-reconciliation.jpg | alt: "Boutique owner comparing point of sale reports with bank statements on a laptop" | query: "boutique owner laptop point of sale reports" -->
 ## Your week belongs to customers, so we handle the numbers
 
-If you run a boutique, a specialty shop or a downtown storefront, your days go to customers and shelves. The books wait until Sunday night, then until the next Sunday night.
+If you run a boutique, a specialty shop or a downtown storefront, your days go to customers and shelves, and that's exactly where your attention belongs. We're glad to take care of the numbers alongside you.
 
-You know your stock, your regulars and your busy weekends. The registers, card deposits and filing deadlines behind them are our side of the counter. RML and Associates CPAs shapes our work around how your store actually runs, not around a template. That means sales tax filed correctly, books that tie to your point of sale, and a business tax return with no unpleasant surprises.
+You know your stock, your regulars and your busy weekends. The registers, card deposits and filing deadlines behind them are our side of the counter. RML and Associates CPAs shapes our work around how your store runs, so you get support that fits. That means sales tax filed correctly, books that tie to your point of sale, and a business tax return with no unpleasant surprises.
 
 Looking for a CPA for your retail store in Laramie? Call us. We'll walk you through where you stand and make sure it makes sense.
 
 <!-- block: checklist-section | variant: standalone -->
 ## Where retail owners tell us the numbers get tricky
 
-- **Three states, three sales tax systems.** Wyoming, Nebraska and Colorado each have their own forms and due dates. A shipped order or a customer from Fort Collins or Cheyenne can raise a question you didn't plan for.
+- **Three states, three sales tax systems.** Wyoming, Nebraska and Colorado each have their own forms and due dates. A shipped order or a customer from Fort Collins or Cheyenne can raise a new question, and we're glad to help sort it out.
 - **Reports that disagree.** The point of sale says one number and the bank says another. Card processor fees, refunds, discounts and gift cards rarely land where you'd expect.
-- **A tax bill after a strong fourth quarter.** A great holiday season, plus new fixtures, a build-out or equipment, can leave a bill nobody budgeted for.
-- **Big decisions without clear margins.** A holiday hire, a lease renewal, later Friday hours or a second location all need your own numbers, not a hunch.
+- **A tax bill after a strong fourth quarter.** A great holiday season, plus new fixtures, a build-out or equipment, can lead to a larger bill than expected. We can help you plan for it.
+- **Big decisions that call for clear margins.** A holiday hire, a lease renewal, later Friday hours or a second location are easier to weigh with your own numbers in front of you.
 
 <!-- block: intro-text | variant: left-aligned -->
 ## What if your books matched your register every month?
@@ -76,7 +76,7 @@ A nonprofit client on working with our team.
 <!-- block: content-split | variant: image-left | image: retail-sales-tax-review.jpg | alt: "Retail shop owner reviewing sales tax paperwork at a checkout counter with an accountant" | query: "retail shop owner reviewing paperwork counter" -->
 ## One local team from first call to filed return
 
-We're locally owned, so you deal with the same people from start to finish, and we shape our services to your store. Professionalism, responsiveness and quality guide how we work. Your first consultation is free, and it's a conversation, not a sales pitch.
+We're locally owned, so you deal with the same people from start to finish, and we shape our services to your store. Professionalism, responsiveness and quality guide how we work. Your first consultation is free, and it's a friendly conversation about your store and your goals.
 
 From there, we set up monthly bookkeeping, sales tax filing and year-round tax planning around your calendar. See everything included in our [accounting services](/accounting).
 
