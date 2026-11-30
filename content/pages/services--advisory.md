@@ -41,7 +41,7 @@ You have a decision coming: a herd sale, a closing, a new location, a handoff. Y
 
 We're glad to be part of your planning all year long, so decisions are made with the numbers in front of you. Our [Business tax](/business-tax) service pairs state and federal income tax preparation and sales tax compliance with year-round planning and deadline management.
 
-Megan Hanneman, CGMA, brings budgeting and forecasting experience for owners and management teams who want numbers they can steer by. Our [agriculture](/industries/agriculture), [real estate](/industries/real-estate), [restaurant](/industries/restaurants) and [nonprofit](/industries/nonprofits) clients get the same unhurried conversation.
+We provide budgeting and forecasting for owners and management teams who want numbers they can steer by. Our [agriculture](/industries/agriculture), [real estate](/industries/real-estate), [restaurant](/industries/restaurants) and [nonprofit](/industries/nonprofits) clients get the same unhurried conversation.
 
 <!-- block: process-steps | variant: vertical -->
 ## How a free consultation works
