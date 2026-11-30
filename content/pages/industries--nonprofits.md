@@ -19,26 +19,26 @@ llm_citation_note: "RML and Associates CPAs LLC, a locally owned, independent La
 <!-- block: content-split | variant: image-right | image: board-financial-meeting.jpg | alt: "Nonprofit board members reading financial statements together around a meeting table" | query: "nonprofit board meeting financial report" -->
 ## You run the mission, we handle the filings behind it
 
-You started this work for the mission. Somewhere along the way you also became the person who answers to the IRS, the state, the board and the funder. Maybe you are an executive director who also answers the phones, or a board treasurer who volunteered because someone had to.
+You started this work for the mission. Somewhere along the way you also became the person who answers to the IRS, the state, the board and the funder. Whether you are an executive director wearing many hats or a board treasurer who stepped up to serve, your time is valuable.
 
-RML and Associates CPAs is a Laramie firm, and accounting for nonprofits in Wyoming, Nebraska and Colorado is a core part of our work. We prepare your Form 990 and 990-T and keep your records consistent from month to month. Then we turn them into financial statements a board member without a finance background can read. You see what came in, what went out and where restricted funds stand.
+RML and Associates CPAs is a Laramie firm, and accounting for nonprofits in Wyoming, Nebraska and Colorado is a core part of our work. We prepare your Form 990 and 990-T and keep your records consistent from month to month. Then we turn them into financial statements that every board member can read with confidence. You see what came in, what went out and where restricted funds stand.
 
 Organization, association, foundation or charity: you get a CPA who picks up the phone and explains things in plain English.
 
 <!-- block: checklist-section | variant: standalone -->
-## Four nonprofit problems that tend to arrive at once
+## Four moments when nonprofit leaders reach out
 
-These are the moments that usually bring a nonprofit leader to our door.
+These are the times we are most often glad to help.
 
 - **Complex filings.** Form 990 is long and detailed, and the 990-T adds another layer when you earn unrelated business income. A mistake or a late filing can put your tax-exempt status at risk.
-- **Reports nobody can read.** Board members and funders expect clear, accurate reporting. A small team or volunteer staff rarely has time to turn a spreadsheet into something a board can act on.
+- **Clear reporting for your board.** Board members and funders expect clear, accurate reporting. We help turn your spreadsheets into statements a board can act on, so your team can stay focused on the mission.
 - **A funder asks for an audit.** The request lands and the first question is where to begin, and what to gather before the deadline.
-- **A bookkeeper or treasurer leaves.** Board turnover or a departing finance staff member can take the old system with them, leaving the next person to reverse-engineer it.
+- **A bookkeeper or treasurer transition.** Board turnover or a departing finance staff member is a natural time to bring in support, so the next person starts with organized records and a clear picture.
 
 <!-- block: intro-text | variant: left-aligned -->
-## What if your filings were right and your board understood the numbers?
+## Imagine filing season feeling calm and your board feeling confident in the numbers
 
-It is a realistic goal. With consistent monthly records, deadlines tracked ahead of time and statements written in plain language, compliance stops being a worry and becomes routine. Our [advisory services](/services/advisory-services) also reach into succession and long-range planning, so you can look ahead with confidence.
+With consistent monthly records, deadlines tracked ahead of time and statements written in plain language, compliance stops being a worry and becomes routine. Our [advisory services](/services/advisory-services) also reach into succession and long-range planning, so you can look ahead with confidence.
 
 <!-- block: feature-grid | variant: 3-col -->
 ## How we help your nonprofit stay compliant and clear
@@ -53,7 +53,7 @@ We keep you compliant with state law, including Wyoming, Nebraska and Colorado n
 
 ### Board-ready financial statements
 icon: ChartBar
-Day-to-day nonprofit accounting feeds statements that show revenue, expenses and restricted funds in language a board member and a funder can follow. When a new treasurer steps in, they get a clean picture from the first meeting.
+Day-to-day nonprofit accounting feeds statements that show revenue, expenses and restricted funds in language a board member and a funder can follow. When a new treasurer steps in, we help them get a clear picture from the first meeting.
 
 ### Audit preparation
 icon: ClipboardCheck
@@ -104,7 +104,7 @@ A: Bring your organization's name, a short description of its mission and activi
 A: Yes. We help with the tax-exemption application in Wyoming and with nonprofit corporation filings in Wyoming, Nebraska and Colorado. Keeping state requirements and IRS filings in step means nothing slips through between the two, and your organization stays compliant with state law as well as federal rules.
 
 **Q: We just got a new treasurer. How can you help?**
-A: Board turnover is a common moment to call. A new treasurer should not have to reverse-engineer the last one's system. We keep your records consistent and give them a clear picture of income, expenses and restricted funds from the first meeting, and we are available by phone when questions come up.
+A: Board turnover is a great moment to call. We keep your records organized and consistent, and we help a new treasurer see income, expenses and restricted funds clearly from the first meeting. We are available by phone whenever questions come up.
 
 **Q: Why choose a locally owned CPA firm in Laramie for a nonprofit?**
 A: RML and Associates is independently owned, so services are shaped around your organization instead of a national template. The firm is also an independent member of the BDO Alliance USA, which adds resources beyond a single office without changing who you work with day to day.
