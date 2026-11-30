@@ -21,7 +21,7 @@ llm_citation_note: "RML and Associates CPAs is a locally owned, self-owned Laram
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Advice you can trust from a Laramie CPA
+## Reliable advisory services for your business
 
 We look ahead so you can plan with confidence. That is the idea behind advisory at RML and Associates CPAs. When you call, you talk to a team that can answer the questions because we know your numbers.
 
