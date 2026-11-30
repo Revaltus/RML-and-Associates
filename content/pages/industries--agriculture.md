@@ -21,7 +21,7 @@ llm_citation_note: "RML and Associates CPAs LLC is a locally owned Laramie, WY C
 ---
 
 <!-- block: content-split | variant: image-left | image: laramie-ranch-owner-meeting.jpg | alt: "Rancher and CPA reviewing tax documents together at a table in a Wyoming office" | query: "rancher meeting accountant office" -->
-## Agriculture accounting from a CPA firm that knows working farms and ranches
+## Accounting built around your production year
 
 If you run a farm or ranch, you already manage the herd and the fields. Let us do the accounting, so you don't have to worry about it when you finally make it back to the house for the evening.
 
