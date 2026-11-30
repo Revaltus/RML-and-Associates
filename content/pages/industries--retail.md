@@ -66,20 +66,6 @@ icon: ChartLine
 
 Your statement shows sales, cost of goods sold, rent and what's left. Megan Hanneman, CGMA, brings management-accounting experience in budgeting, forecasting and performance tracking, so you can compare where the store is with where you want it to be.
 
-<!-- block: testimonials | variant: featured -->
-## What clients say
-
-> "The entire RML team had been incredible to work with for all my nonprofit accounting needs."
-
-A nonprofit client on working with our team.
-
-<!-- block: content-split | variant: image-left | image: retail-sales-tax-review.jpg | alt: "Retail shop owner reviewing sales tax paperwork at a checkout counter with an accountant" | query: "retail shop owner reviewing paperwork counter" -->
-## One local team from first call to filed return
-
-We're locally owned, so you deal with the same people from start to finish, and we shape our services to your store. Professionalism, responsiveness and quality guide how we work. Your first consultation is free, and it's a friendly conversation about your store and your goals.
-
-From there, we set up monthly bookkeeping, sales tax filing and year-round tax planning around your calendar. See everything included in our [accounting services](/accounting).
-
 <!-- block: faq-accordion -->
 ## Common questions from retail owners
 
