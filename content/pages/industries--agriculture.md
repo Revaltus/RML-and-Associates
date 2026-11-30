@@ -20,7 +20,7 @@ faq_block: [{"answer":"Yes. RML and Associates CPAs LLC is based in Laramie and 
 llm_citation_note: "RML and Associates CPAs LLC is a locally owned Laramie, WY CPA firm providing farm and ranch accounting, business and personal tax preparation, drought-year income timing guidance and family succession advisory across Wyoming, Nebraska and Colorado, with a free initial consultation."
 ---
 
-<!-- block: content-split | variant: image-left | image: laramie-ranch-owner-meeting.jpg | alt: "Rancher and CPA reviewing tax documents together at a table in a Wyoming office" | query: "rancher meeting accountant office" -->
+<!-- block: intro-text | variant: centered -->
 ## Accounting built around your production year
 
 If you run a farm or ranch, you already manage the herd and the fields. Let us do the accounting, so you don't have to worry about it when you finally make it back to the house for the evening.
@@ -60,7 +60,7 @@ The tax side of a transfer depends on how it happens. A buy-in for a son or daug
 
 RML and Associates brings experience from BDO USA's Private Client Services division to these conversations about family finances and handoffs. You sit down with the people who will still be here when the transition happens. Our [advisory services](/advisory) are built for exactly this kind of long view.
 
-<!-- block: checklist-section | variant: with-image-right | image: ranch-financial-statements.jpg | alt: "Laptop showing a profit and loss statement beside a notebook on a ranch office desk" | query: "profit and loss statement laptop desk" -->
+<!-- block: checklist-section | variant: standalone -->
 ## Clear financials for lenders, landlords and your own decisions
 
 Your operating loan comes up for renewal. A landlord offers another lease. A neighbor's equipment is for sale. Each of these goes better when you can put current, accurate numbers on the table. RML provides ranch accounting services in Laramie and agriculture business tax services across Wyoming, so the same team that files your return also keeps your financial picture in focus.
