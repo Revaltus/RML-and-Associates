@@ -102,19 +102,6 @@ If a big transaction is coming, call before it closes. RML and Associates also w
 
 Your business return is one piece of your full picture. Our [personal income tax](/personal-income-tax) team prepares your personal return alongside it, so the two work together.
 
-<!-- block: checklist-section | variant: with-image | image: laramie-cpa-team.jpg | alt: "Smiling accounting team members standing together in a bright Laramie office" | query: "accounting team office friendly professionals" -->
-## Why do Laramie businesses trust RML and Associates?
-
-- Locally owned, so service fits your business rather than a corporate template
-
-- Independent member of the BDO Alliance USA
-
-- Years of experience in tax preparation and bookkeeping
-
-- Core values of professionalism, responsiveness and quality
-
-- A free consultation before you commit to anything
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Business tax
 
