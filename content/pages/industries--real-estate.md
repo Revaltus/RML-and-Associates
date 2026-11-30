@@ -23,24 +23,24 @@ llm_citation_note: "RML and Associates CPAs, a locally owned Laramie, WY CPA fir
 <!-- block: content-split | variant: image-right | image: agent-reviewing-commission-statement.jpg | alt: "Real estate agent reviewing a commission statement and calendar at a desk" | query: "real estate agent working at desk" -->
 ## Commission income without the tax surprise
 
-A closing lands in March, nothing in April, and two in May. If you're a real estate agent or broker paid on commission, you know the rhythm. The IRS still expects estimated tax payments on a schedule, whether or not your income follows one.
+A closing lands in March, nothing in April, and two in May. Real estate agents and brokers paid on commission work with that rhythm every year. The IRS still expects estimated tax payments on a schedule, whether or not your income follows one.
 
-We set your estimated payments around your actual closings and pending pipeline, so they reflect how your year is really going. When a big commission arrives, we adjust. When a slow stretch hits, we adjust again, so you aren't sending money you may need for marketing or rent.
+We set your estimated payments around your actual closings and pending pipeline, so they reflect how your year is really going. When a big commission arrives, we adjust. When a slow stretch hits, we adjust again, so your cash stays available for marketing, rent and the rest of your business.
 
 The same goes for investors and landlords. A flip, a trade or a new rental changes your return, and we plan for it. If you need a real estate agent tax accountant in Wyoming, Nebraska or Colorado who starts with your calendar of closings, you're in the right place.
 
 <!-- block: checklist-section | variant: standalone -->
 ## Common tax questions for commission and rental income
 
-- **Estimated taxes that follow your income.** Commission-based 1099 income is uneven, so we shape quarterly payments around your closings to avoid paying too much in a slow month or too little after a big one.
-- **Expenses worth recording.** Mileage to showings, signs, photography, licensing and MLS fees, continuing education and the home office add up. We help you capture them as they happen so every legitimate deduction reaches your return.
+- **Estimated taxes that follow your income.** Commission-based 1099 income is uneven, so we shape quarterly payments around your closings to match each slow month and each big one.
+- **Expenses worth recording.** Mileage to showings, signs, photography, licensing and MLS fees, continuing education and the home office add up. We make recording them simple, so your return reflects the full picture of your work.
 - **Clarity before the deal closes.** When a flip sells or a building trades, we can model the tax result ahead of time, while all of your options are still open.
-- **Records that grow with your portfolio.** A spreadsheet that works for two rentals can become harder to manage at five. We help you keep each payment and repair organized by building.
+- **Records that grow with your portfolio.** As your portfolio grows, we help you keep each payment and repair organized by building.
 
 <!-- block: intro-text | variant: left-aligned -->
 ## What if you knew the tax before the closing?
 
-You can. We model the tax result of buying, flipping, holding or exchanging a property using your real income and your basis, so you decide with the numbers in hand. It's part of our [advisory services](/advisory-services), and it works best when you call before you sign.
+We can help. We model the tax result of buying, flipping, holding or exchanging a property using your real income and your basis, so you decide with the numbers in hand. It's part of our [advisory services](/advisory-services), and it works best when you call before you sign.
 
 <!-- block: feature-grid | variant: 3-col -->
 ## Tax planning built around your closings and your portfolio
@@ -53,12 +53,12 @@ We base quarterly payments on closed deals and pending contracts, then adjust af
 ### Expense tracking that fits an agent's week
 icon: Receipt
 
-We show you what to record: mileage, signage, licensing and MLS fees, continuing education and a qualifying home office. Then we make sure the legitimate ones reach your return.
+We work with the expenses you already have: mileage, signage, licensing and MLS fees, continuing education and a qualifying home office. Then we help carry them onto your return.
 
 ### Deal modeling before you commit
 icon: TrendingUp
 
-Buy, flip, hold or exchange, side by side. You see what each path leaves you after federal and state tax. For investment property, we also weigh a 1031 exchange against a straight sale, and we'll tell you when it isn't a fit.
+Buy, flip, hold or exchange, side by side. You see what each path leaves you after federal and state tax. For investment property, we also weigh a 1031 exchange against a straight sale, and we'll walk you through whether it suits your goals.
 
 ### Rental property returns, address by address
 icon: Home
@@ -68,7 +68,7 @@ Income and expenses reported property by property, depreciation calculated for e
 ### Books that keep pace as you add properties
 icon: Calculator
 
-Rent and expenses tracked by property, with each building or project kept separate. If you're still on desktop software, we help move QuickBooks Desktop to an online platform so your records stay current.
+Rent and expenses tracked by property, with each building or project kept separate. If you use desktop software today, we can help you move from QuickBooks Desktop to an online platform so your records stay current.
 
 <!-- block: testimonials | variant: featured -->
 ## What clients say
