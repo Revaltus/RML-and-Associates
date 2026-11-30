@@ -11,7 +11,7 @@ hero: "hero-split"
 hero_variant: "image-right"
 hero_image: "laramie-cpa-advisory-meeting.jpg"
 hero_image_alt: "CPA and business owner discussing financial plans over documents at a conference table"
-hero_subhead: "Talk through the purchase, the sale or the deadline with a local CPA before it costs you"
+hero_subhead: "Talk through the purchase, the sale or the deadline with a local CPA who is glad to help you plan ahead"
 hero_headline: "Advice you can trust from a Laramie CPA"
 answer_block: "RML and Associates CPAs provides CPA advisory services in Laramie, WY for farms and ranches, real estate agents and investors, restaurants, retailers, professional services and nonprofits across Wyoming, Nebraska and Colorado. Advice starts before the deal, the filing or the deadline, and the first consultation is free. The firm is locally owned and an independent member of the BDO Alliance USA."
 eeat_signals: ["Locally owned and self-owned Laramie, WY CPA firm serving Wyoming, Nebraska and Colorado","Independent member of the BDO Alliance USA","Core values of professionalism, responsiveness and quality","RML and Associates supports budgeting and forecasting for owners and management teams","Business Tax service covers state and federal income tax, sales tax compliance, and year-round planning and deadline management","Form 990 and 990-T preparation and state law compliance for non-profit clients","Published non-profit client testimonial describing the team as incredible to work with"]
@@ -37,9 +37,9 @@ You have a decision coming: a herd sale, a closing, a new location, a handoff. Y
 - **Non-profit compliance:** We prepare Form 990 and 990-T and keep you compliant with state law.
 
 <!-- block: content-split | variant: image-right | image: business-owner-tax-review.jpg | alt: "Business owner and CPA reviewing a profit and loss statement together at a desk" | query: "business owner reviewing financials with accountant" -->
-## Planning all year, not just in April
+## Planning with you all year long
 
-Most owners hear from their CPA twice a year, and by then the decisions are made. We work the other way around. Our [Business tax](/business-tax) service pairs state and federal income tax preparation and sales tax compliance with year-round planning and deadline management.
+We're glad to be part of your planning all year long, so decisions are made with the numbers in front of you. Our [Business tax](/business-tax) service pairs state and federal income tax preparation and sales tax compliance with year-round planning and deadline management.
 
 Megan Hanneman, CGMA, brings budgeting and forecasting experience for owners and management teams who want numbers they can steer by. Our [agriculture](/industries/agriculture), [real estate](/industries/real-estate), [restaurant](/industries/restaurants) and [nonprofit](/industries/nonprofits) clients get the same unhurried conversation.
 
