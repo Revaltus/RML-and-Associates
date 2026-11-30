@@ -30,7 +30,7 @@ RML and Associates CPAs LLC is a locally owned firm in Laramie, serving agricult
 Calves, hay and grain don't pay on a monthly schedule, and feed, fuel and repairs don't wait for the sale barn. Looking for a CPA for farmers and ranchers who understands that rhythm? Start here.
 
 <!-- block: content-split | variant: image-right | image: farm-tax-return-review.jpg | alt: "Farmer going over a printed tax return with an accountant at a desk" | query: "farmer reviewing tax return accountant" -->
-## Farm and ranch tax preparation built around your production year
+## Farm and ranch tax preparation and planning
 
 A tax return should reflect how your operation actually earns money. For a cattle producer, that may be one big check in the fall. For a hay or grain grower, it depends on the crop, the weather and when you choose to sell.
 
