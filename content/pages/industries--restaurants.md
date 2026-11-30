@@ -66,13 +66,6 @@ icon: Target
 
 Equipment purchases, a new partner, a second location, succession, or a merger, acquisition or sale. We model what each does to your taxes and cash flow, and help you map the next three to five years so you aren't deciding under pressure.
 
-<!-- block: content-split | variant: image-left | image: restaurant-profit-loss-review.jpg | alt: "Chef and manager reviewing monthly financial statements together in a restaurant kitchen" | query: "restaurant manager reviewing financial statements" -->
-## What working with us looks like
-
-It starts with a free consultation. Bring last year's return and a recent profit and loss statement, and you'll leave knowing where your restaurant stands and what to tackle first.
-
-From there, our conversations run all year, not just in filing season. You hear from us first when something in the numbers looks off. See [what's included in our services](/services) for the full list.
-
 <!-- block: faq-accordion -->
 ## Common questions from restaurant owners
 
