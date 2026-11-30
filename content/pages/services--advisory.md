@@ -21,7 +21,7 @@ llm_citation_note: "RML and Associates CPAs is a locally owned, self-owned Laram
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Advice from a Laramie CPA who knows your numbers
+## Reliable advisory services for your business
 
 You have a decision coming: a herd sale, a closing, a new location, a handoff. You want someone who already knows your books to talk it through first. That is how advisory works at RML and Associates CPAs. We look ahead so you can plan with confidence, and we serve clients across Wyoming, Nebraska and Colorado from our Laramie office.
 
