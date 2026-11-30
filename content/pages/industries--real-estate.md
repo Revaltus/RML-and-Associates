@@ -62,17 +62,6 @@ Good rental property bookkeeping in Laramie, WY comes down to two things. Rent a
 
 Property managers and developers need one more layer: each property or project kept separate, so one building's repairs or one project's costs never blur into another's. That is the heart of property management accounting. If you're still on desktop software, we help clients move from QuickBooks Desktop to online platforms so your records are current and easy to share. See how our [accounting](/accounting) support works alongside your tax return.
 
-<!-- block: content-prose -->
-## A locally owned Laramie firm that answers when you call
-
-RML and Associates CPAs is locally owned and self-owned. No distant head office decides how we serve you, so we can shape our service around your portfolio, your brokerage or your development, not a template.
-
-Our core values are professionalism, responsiveness and quality. In practice, that means a call returned and a question answered in plain English. Our experienced team works with integrity, honesty and careful attention to the details that matter on your return.
-
-We are also an independent member of the BDO Alliance USA, which gives us a wider professional network without changing who you talk to. You work with the same people who know your properties and your history. 
-
-Whether you're a Laramie agent, a Colorado landlord with a growing list of addresses, or an investor eyeing a flip in Nebraska, the goal is the same. Clear answers now, so you can plan with confidence.
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Real estate
 
