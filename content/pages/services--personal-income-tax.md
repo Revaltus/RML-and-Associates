@@ -51,6 +51,34 @@ Call us while a big decision is still open. We'll talk through how it may affect
 - **A dry summer changes the herd plan.** Drought sales and a big fall sale can shift your tax picture. See our [agriculture clients](/industries/agriculture).
 - **Tip income and tip credits.** Tracking them as they happen keeps your paperwork ready. See our [restaurant clients](/industries/restaurants).
 
+### Self-employment or side business income
+icon: CheckCircle
+
+Navigating self-employment taxes, quarterly estimated payments, home office or equipment deductions, and depreciation rules.
+
+[[3](https://www.google.com/goto?url=CAESxwEBxCJF10S4Uoehg7Wmvb1er3a8Rhxz7sCHUp_-dzWMd-G7RsD72RAtJWSJv54lSe1YoDWezXAmtXRu95wvXa2u1si1XjqLltRA2sN4itc_ryalJI_57zZV4fZ1XPT7PdQ531cttjMf_mmcKje2M-sfveux1w2rYM3MJDfqcXdfsd69QtGRr6xGS2zAZKbOL00qD5yfYvbosItwnA0AOMR28k5bsE3a9zw7VPzu3lv-bhjMaHk4jyEKzkUa0943qVjiUNCzcLv5)
+
+### Major life events
+icon: CheckCircle
+
+Getting married, divorcing, welcoming a child, retiring, or losing a spouse—each affects filing status, credits, asset splits, or estate rules.
+
+[[3](https://www.google.com/goto?url=CAESZQHEIkXX3iqosE4mMgxMITve9DPmwgmZci-6b4ASUwzlwXzB2q1lRl4401N098Qro4FoMDO1QqppGhWaPXRPbXQUpOwDsAfoQ0HRxbF6NWr-qOvlaPMYrOOTkzm8wuX9AdnjB3dN)
+
+### Real estate transactions
+icon: CheckCircle
+
+Buying or selling a home for a significant gain, or renting out property where you must track expenses, rental income, and depreciation.
+
+### Complex investments or windfalls
+icon: CheckCircle
+
+Handling stock compensation, large capital gains or carryforward losses, trusts, or inheritances
+
+### IRS notices, audits or unfiled returns
+icon: CheckCircle
+
+Resolving back taxes, catching up on unfiled prior years, or having a professional represent you during an audit or disputehis item.
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Personal income tax
 
