@@ -39,9 +39,7 @@ You have a decision coming: a herd sale, a closing, a new location, a handoff. Y
 <!-- block: content-split | variant: image-right | image: business-owner-tax-review.jpg | alt: "Business owner and CPA reviewing a profit and loss statement together at a desk" | query: "business owner reviewing financials with accountant" -->
 ## Planning with you all year long
 
-We're glad to be part of your planning all year long, so decisions are made with the numbers in front of you. Our [Business tax](/business-tax) service pairs state and federal income tax preparation and sales tax compliance with year-round planning and deadline management.
-
-We provide budgeting and forecasting for owners and management teams who want numbers they can steer by. Our [agriculture](/industries/agriculture), [real estate](/industries/real-estate), [restaurant](/industries/restaurants) and [nonprofit](/industries/nonprofits) clients get the same unhurried conversation.
+We're glad to be part of your planning all year long, so decisions are made with the numbers in front of you. Our [Business tax](/business-tax) service pairs state and federal income tax preparation and sales tax compliance with year-round planning and deadline management. We provide budgeting and forecasting for owners and management teams who want numbers they can steer by. 
 
 <!-- block: industry-cards | variant: 3-col -->
 ## Industries we advise
