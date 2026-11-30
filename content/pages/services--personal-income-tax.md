@@ -23,18 +23,33 @@ Personal income tax preparation at RML and Associates comes down to two things: 
 
 Federal and state tax return filing is handled start to finish. Your return is filed electronically, and if you're owed a refund, direct deposit gets it to your bank account faster than a paper check. If you owe, you'll know the amount and the due date before you file.
 
-Need more time? Filing extensions and estimated tax calculations are part of the service, so a busy month doesn't leave you scrambling. Have a W-2, a stack of 1099s, or both? Bring them. The goal is a return that makes sense to you.
+Have a W-2, a stack of 1099s, or both? Bring them. The goal is a return that makes sense to you.
+
+<!-- block: checklist-section | variant: standalone -->
+## What's included with your personal tax return
+
+- Accurate, on-time federal and state returns prepared by a CPA
+- Electronic filing with direct deposit for refunds
+- Tax planning strategies built around your income and goals
+- Estimated tax calculations to keep quarterly payments close to what you owe
+- Filing extensions when you need more time
+- A clear look at what you owe, and when, before anything is filed
 
 <!-- block: content-split | variant: image-left | image: year-round-planning.jpg | alt: "Calendar and calculator on a desk beside a planning notebook" | query: "tax planning calendar calculator desk" -->
 ## How can I plan ahead so tax season holds no surprises?
 
 We look ahead so you can plan with confidence. For your personal return, that means a conversation before the year ends, not a bill in April.
 
-Planning strategies are built around your real numbers: your income, your deductions, your goals. Estimated tax calculations keep quarterly payments close to what you will owe. If you need more time, a filing extension is on the table.
+Planning strategies are built around your real numbers: your income, your deductions, your goals.
 
-The moments that cause the most trouble are big ones. A sale closes. You buy a second property. A flip pays off sooner than expected. Each can create a tax bill nobody saw coming.
+Call us while a big decision is still open. We'll talk through how it may affect your return, so you can decide with the full picture. We won't promise a savings number, because honest planning starts with your facts.
 
-Call us while the deal is still open. We'll talk through how the deal may affect your return, so you can decide with the full picture. We won't promise a savings number, because honest planning starts with your facts.
+<!-- block: feature-grid | variant: 3-col -->
+## Moments worth a planning call
+
+- **A sale closes or a flip pays off early.** Commission, sale and portfolio income can create a tax bill nobody saw coming. See our [real estate work](/industries/real-estate).
+- **A dry summer changes the herd plan.** Drought sales and a big fall sale can shift your tax picture. See our [agriculture clients](/industries/agriculture).
+- **Tip income and tip credits.** Tracking them as they happen keeps your paperwork ready. See our [restaurant clients](/industries/restaurants).
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Personal income tax
