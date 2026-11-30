@@ -27,7 +27,7 @@ If you run a farm or ranch, you already manage the herd and the fields. Let us d
 
 RML and Associates CPAs LLC is a locally owned firm in Laramie, serving agriculture clients across Wyoming, Nebraska and Colorado. Because the firm is independently-owned, we can tailor our work to the way your operation runs. Accounting, tax and advisory is what we do best, and agriculture accounting is a big part of it.
 
-Calves, hay and grain don't pay on a monthly schedule, and feed, fuel and repairs don't wait for the sale barn. Looking for a CPA for farmers and ranchers in Wyoming who understands that rhythm? Start here.
+Calves, hay and grain don't pay on a monthly schedule, and feed, fuel and repairs don't wait for the sale barn. Looking for a CPA for farmers and ranchers who understands that rhythm? Start here.
 
 <!-- block: content-split | variant: image-right | image: farm-tax-return-review.jpg | alt: "Farmer going over a printed tax return with an accountant at a desk" | query: "farmer reviewing tax return accountant" -->
 ## Farm and ranch tax preparation built around your production year
