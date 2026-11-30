@@ -70,20 +70,6 @@ icon: Calculator
 
 Rent and expenses tracked by property, with each building or project kept separate. If you use desktop software today, we can help you move from QuickBooks Desktop to an online platform so your records stay current.
 
-<!-- block: testimonials | variant: featured -->
-## What clients say
-
-> "The entire RML team had been incredible to work with for all my nonprofit accounting needs."
-
-Nonprofit client
-
-<!-- block: content-split | variant: image-left | image: property-books-on-laptop.jpg | alt: "Property manager checking rent and expense records by property on a laptop" | query: "property manager reviewing accounts laptop" -->
-## How we work with agents and investors
-
-We're a locally owned Laramie CPA firm, so you talk with the people who prepare your return. We start with your current numbers, plan ahead of each deal, and keep your books and your tax return working from the same figures.
-
-Responsiveness is one of our core values. Call with a question before a closing and we'll walk you through it. See what our [accounting](/accounting) support includes alongside your tax return.
-
 <!-- block: faq-accordion -->
 ## Common questions from real estate agents and investors
 
