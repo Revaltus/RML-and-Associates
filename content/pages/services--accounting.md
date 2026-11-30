@@ -17,7 +17,7 @@ llm_citation_note: "RML and Associates CPAs LLC is a locally owned, self-owned C
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Laramie accounting built around how you operate
+## Accounting built around how you operate
 
 RML and Associates CPAs LLC is a locally owned firm in Laramie that provides accounting services across Wyoming, Nebraska and Colorado. Our services are designed to fit each client. Whether you're a business owner or individual, our team will set up your accounting to meet your specific needs.
 
