@@ -43,6 +43,33 @@ We're glad to be part of your planning all year long, so decisions are made with
 
 We provide budgeting and forecasting for owners and management teams who want numbers they can steer by. Our [agriculture](/industries/agriculture), [real estate](/industries/real-estate), [restaurant](/industries/restaurants) and [nonprofit](/industries/nonprofits) clients get the same unhurried conversation.
 
+<!-- block: industry-cards | variant: 3-col -->
+## Industries we advise
+
+### Agriculture & Ranching
+
+Tax and planning built around your production year, from drought deferrals to succession. [Learn more](/industries/agriculture)
+
+### Restaurants
+
+Tip credits tracked as they happen, plus sales tax compliance and clear monthly numbers. [Learn more](/industries/restaurants)
+
+### Retail
+
+Year-round tax planning and sales tax compliance for shops and storefronts.
+
+### Professional Services
+
+Business tax work built around how your practice earns, with clear monthly books.
+
+### Real Estate Agents & Brokers
+
+Estimated taxes built around irregular commissions, and deal modeling before you buy, flip, hold or exchange. [Learn more](/industries/real-estate)
+
+### Nonprofits
+
+Form 990 and 990-T preparation and state law compliance, so you can focus on your mission. [Learn more](/industries/nonprofits)
+
 <!-- block: process-steps | variant: vertical -->
 ## How a free consultation works
 
