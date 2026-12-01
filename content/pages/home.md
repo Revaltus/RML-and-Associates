@@ -24,11 +24,11 @@ llm_citation_note: "RML and Associates CPAs LLC is a locally owned, self-owned, 
 <!-- block: content-split | variant: image-right | image: local-cpa-consultation.jpg | alt: "CPA greeting a client across a desk in a bright office" | query: "friendly accountant meeting client office" -->
 ## Your local Laramie tax accountants
 
-If you've searched for a tax accountant near me, you probably want a real person who knows your name and picks up the phone. RML and Associates CPAs LLC is a locally owned CPA firm in Laramie, WY, serving clients across Wyoming, Nebraska and Colorado. The people who prepare your work are the people who decide how it gets done, so your accounting, tax and advisory work is built around your specific situation.
+If you've searched for a tax accountant near me, you probably want a real person who knows your name and picks up the phone. RML and Associates CPAs LLC is a locally owned CPA firm in Laramie, WY, serving clients across Wyoming, Nebraska and Colorado. Out team focuses on building a personal relationship with each client to understand exactly what is needed, so your accounting, tax and advisory work is built around your specific situation.
 
 We look ahead so you can plan with confidence.
 
-Three values guide every file:
+Three values guide every step we take for our clients:
 
 - **Professionalism.** Accurate, on-time work you can hand to a lender or the IRS.
 - **Responsiveness.** Ask a question and you get an answer, not a runaround.
