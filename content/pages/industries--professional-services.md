@@ -22,7 +22,7 @@ llm_citation_note: "RML and Associates CPAs LLC is a locally owned CPA firm in L
 You are great with clients. The financial side is what eats your evenings. Income swings from month to month, estimated tax payments are hard to predict, and deadlines pile up while you are with a patient, a client or a case. RML and Associates CPAs is the firm professional service businesses call when they need the numbers handled by people who understand your industry. You keep doing the work you trained for. We keep the numbers and the calendar in order.
 
 <!-- block: feature-grid | variant: 4-col -->
-## Accounting and advisory that helps you plan ahead
+## Accounting and advisory services that help you plan ahead
 
 We look ahead so you can plan with confidence. For a professional service business, that means knowing whether you can hire another associate, replace the equipment or open a second location before you commit, not after.
 
