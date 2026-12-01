@@ -21,24 +21,6 @@ llm_citation_note: "RML and Associates CPAs LLC is a locally owned CPA firm in L
 
 You are great with clients. The financial side is what eats your evenings. Income swings from month to month, estimated tax payments are hard to predict, and deadlines pile up while you are with a patient, a client or a case. RML and Associates CPAs is the firm professional service businesses call when they need the numbers handled by people who understand your industry. You keep doing the work you trained for. We keep the numbers and the calendar in order.
 
-<!-- block: content-split | variant: image-right | image: practice-owner-tax-review.jpg | alt: "CPA reviewing business tax documents with a professional practice owner at a desk" | query: "accountant reviewing tax documents with business owner" -->
-## Business tax work built around earnings
-
-A larger-than-expected tax bill is usually what sends a practice owner looking for a new CPA. It rarely comes from nowhere. It comes from nobody looking at the numbers until April.
-
-We prepare and file your [business tax](/business-tax) returns at the state and federal level, and we handle local and state sales tax compliance when your business collects it. We also produce profit and loss statements, so you can see how the practice is actually doing during the year, not after it closes.
-
-The work does not stop when the return is filed. We plan through the year and keep track of your deadlines, so filings and payments never sneak up on you. When something changes, such as a new hire, a new location or a big purchase, call us before it happens. A short conversation now is easier than a surprise later.
-
-<!-- block: content-split | variant: image-left | image: personal-return-planning.jpg | alt: "Accountant and professional discussing personal income tax return paperwork at a table" | query: "accountant explaining tax return to client" -->
-## Personal returns that account for your income
-
-Your business and personal returns need to agree. 
-
-We prepare your [personal income tax](/personal-income-tax) return alongside the business return, so one team sees both sets of numbers. That means fewer gaps, fewer questions in March and no last-minute scramble to find a figure that lives in someone else's file.
-
-You get accurate, on-time returns, filed electronically with direct deposit for any refund. If you need more time, we file the extension. We also calculate your estimated tax payments, so you are paying based on what the practice is earning now, not a guess from last year. Income that swings by month is exactly why those estimates matter.
-
 <!-- block: feature-grid | variant: 4-col -->
 ## Accounting and advisory that helps you plan ahead
 
@@ -54,6 +36,15 @@ Every professional service business earns a little differently, so we tailor the
 - **Medical professionals:** Clean monthly books and profit and loss statements show what the practice earned, even when insurance and patient payments arrive on a different schedule than expenses.
 
 Whatever your field, call us and tell us how your business works. We will take the time to walk you through your numbers and make sure they make sense.
+
+<!-- block: content-split | variant: image-right | image: practice-owner-tax-review.jpg | alt: "CPA reviewing business tax documents with a professional practice owner at a desk" | query: "accountant reviewing tax documents with business owner" -->
+## Business tax work built around earnings
+
+A larger-than-expected tax bill is usually what sends a practice owner looking for a new CPA. It rarely comes from nowhere. It comes from nobody looking at the numbers until April.
+
+We prepare and file your [business tax](/business-tax) returns at the state and federal level, and we handle local and state sales tax compliance when your business collects it. We also produce profit and loss statements, so you can see how the practice is actually doing during the year, not after it closes.
+
+The work does not stop when the return is filed. We plan through the year and keep track of your deadlines, so filings and payments never sneak up on you. When something changes, such as a new hire, a new location or a big purchase, call us before it happens. A short conversation now is easier than a surprise later.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Professional services
