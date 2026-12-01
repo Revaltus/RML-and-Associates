@@ -68,25 +68,6 @@ Estimated taxes built around irregular commissions, and deal modeling before you
 
 Form 990 and 990-T preparation and state law compliance, so you can focus on your mission. [Learn more](/industries/nonprofits)
 
-<!-- block: process-steps | variant: vertical -->
-## How a free consultation works
-
-### Reach out
-
-Call or use the contact page. A person replies promptly.
-
-### Tell us how you operate
-
-Ranch, restaurant, portfolio, practice or non-profit: we start with how it runs.
-
-### Look at what is coming
-
-We go through upcoming deadlines and decisions.
-
-### Leave with a next step
-
-You know what to do and who is doing it.
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Advisory services
 
