@@ -68,13 +68,7 @@
     },
     {
       "label": "Resources",
-      "url": "/resources",
-      "children": [
-        {
-          "label": "Forms, Documents, and Links",
-          "url": "/resources/links"
-        }
-      ]
+      "url": "/resources"
     },
     {
       "label": "Contact",
